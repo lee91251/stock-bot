@@ -31,56 +31,6 @@
   },
   "recommendations": [
     {
-      "date": "2026-09-01",
-      "month": "2026-09",
-      "ticker": "418470.KQ",
-      "name": "KT밀리의서재",
-      "price": 9900.0,
-      "score": 111,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-09-01",
-      "month": "2026-09",
-      "ticker": "243070.KQ",
-      "name": "휴온스",
-      "price": 21400.0,
-      "score": 105,
-      "buy_signal": false,
-      "result": null
-    },
-    {
-      "date": "2026-09-01",
-      "month": "2026-09",
-      "ticker": "005430.KS",
-      "name": "한국공항",
-      "price": 80700.0,
-      "score": 101,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-09-01",
-      "month": "2026-09",
-      "ticker": "108320.KS",
-      "name": "LX세미콘",
-      "price": 36600.0,
-      "score": 99,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-09-01",
-      "month": "2026-09",
-      "ticker": "001750.KS",
-      "name": "한양증권",
-      "price": 19500.0,
-      "score": 98,
-      "buy_signal": false,
-      "result": null
-    },
-    {
       "date": "2026-09-02",
       "month": "2026-09",
       "ticker": "015760.KS",
@@ -3027,6 +2977,56 @@
       "name": "롯데정밀화학",
       "price": 30950.0,
       "score": 108,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-11-30",
+      "month": "2026-11",
+      "ticker": "009830.KS",
+      "name": "한화솔루션",
+      "price": 20700.0,
+      "score": 109,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-11-30",
+      "month": "2026-11",
+      "ticker": "015760.KS",
+      "name": "한국전력",
+      "price": 26150.0,
+      "score": 108,
+      "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-11-30",
+      "month": "2026-11",
+      "ticker": "002380.KS",
+      "name": "KCC",
+      "price": 350500.0,
+      "score": 108,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-11-30",
+      "month": "2026-11",
+      "ticker": "009540.KS",
+      "name": "HD한국조선해양",
+      "price": 230500.0,
+      "score": 107,
+      "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-11-30",
+      "month": "2026-11",
+      "ticker": "192400.KS",
+      "name": "쿠쿠홀딩스",
+      "price": 25350.0,
+      "score": 105,
       "buy_signal": true,
       "result": null
     }
