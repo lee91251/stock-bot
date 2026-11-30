@@ -27,59 +27,13 @@
     "2026-11": {
       "total": 0,
       "wins": 0
+    },
+    "2026-12": {
+      "total": 0,
+      "wins": 0
     }
   },
   "recommendations": [
-    {
-      "date": "2026-09-02",
-      "month": "2026-09",
-      "ticker": "015760.KS",
-      "name": "한국전력",
-      "price": 32350.0,
-      "score": 116,
-      "buy_signal": false,
-      "result": null
-    },
-    {
-      "date": "2026-09-02",
-      "month": "2026-09",
-      "ticker": "104460.KQ",
-      "name": "디와이피엔에프",
-      "price": 7890.0,
-      "score": 113,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-09-02",
-      "month": "2026-09",
-      "ticker": "039490.KS",
-      "name": "키움증권",
-      "price": 282000.0,
-      "score": 106,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-09-02",
-      "month": "2026-09",
-      "ticker": "418470.KQ",
-      "name": "KT밀리의서재",
-      "price": 9820.0,
-      "score": 106,
-      "buy_signal": false,
-      "result": null
-    },
-    {
-      "date": "2026-09-02",
-      "month": "2026-09",
-      "ticker": "051370.KQ",
-      "name": "인터플렉스",
-      "price": 6760.0,
-      "score": 104,
-      "buy_signal": true,
-      "result": null
-    },
     {
       "date": "2026-09-03",
       "month": "2026-09",
@@ -3027,6 +2981,56 @@
       "name": "쿠쿠홀딩스",
       "price": 25350.0,
       "score": 105,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-01",
+      "month": "2026-12",
+      "ticker": "015760.KS",
+      "name": "한국전력",
+      "price": 26650.0,
+      "score": 125,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-01",
+      "month": "2026-12",
+      "ticker": "472850.KQ",
+      "name": "폰드그룹",
+      "price": 3640.0,
+      "score": 118,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-01",
+      "month": "2026-12",
+      "ticker": "192400.KS",
+      "name": "쿠쿠홀딩스",
+      "price": 25400.0,
+      "score": 105,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-01",
+      "month": "2026-12",
+      "ticker": "002170.KS",
+      "name": "SYTS",
+      "price": 46950.0,
+      "score": 105,
+      "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-12-01",
+      "month": "2026-12",
+      "ticker": "009970.KS",
+      "name": "영원무역홀딩스",
+      "price": 166700.0,
+      "score": 101,
       "buy_signal": true,
       "result": null
     }
