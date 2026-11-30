@@ -159,13 +159,17 @@ jobs:
           cache: "pip"
       - name: 패키지 설치
         run: pip install -r requirements.txt
+      - name: 장전 동시호가 자사주 주문 (11/30 — 시가 체결, 거부되면 09:00 회차가 삼)
+        continue-on-error: true
+        run: python stock.py --preopen
       - name: 장전 브리핑
         run: python stock.py --premarket
       - name: 대시보드 + mirae_paper + alerts 커밋
+        if: always()   # 11/30: 브리핑이 실패해도 장전 주문 기록(positions.json)은 반드시 커밋 — 09:00 회차 중복 매수 방지
         env:
           DASHBOARD_PASSWORD: ${{ secrets.DASHBOARD_PASSWORD }}
         run: |
-          bash .github/scripts/encrypt_dashboard.sh
+          bash .github/scripts/encrypt_dashboard.sh || true
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           [ -d docs ] && git add docs/ || true
@@ -174,6 +178,7 @@ jobs:
           [ -f ai_advisor_log.json ] && git add ai_advisor_log.json || true
           [ -f tomorrow_picks.json ] && git add tomorrow_picks.json || true
           [ -f insider_log.json ] && git add insider_log.json || true
+          [ -f positions.json ] && git add positions.json || true   # 11/30 장전 동시호가 자사주 주문 기록
           echo "=== git status (디버그) ==="
           git status --short
           git diff --staged --quiet && echo "변경 없음 — commit 스킵" && exit 0 || true

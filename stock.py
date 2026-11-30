@@ -6667,11 +6667,12 @@ def _trend_candidates(now: datetime) -> list:
     return out
 
 
-def _buyback_candidates(bi: dict, now: datetime) -> list:
+def _buyback_candidates(bi: dict, now: datetime, preopen: bool = False) -> list:
     """11/20: 자사주 매입 스윙 후보 — '자기주식 취득 결정' 공시가 직전 거래일~어제 접수된 종목(=오늘이 공시 다음 거래일).
 
     연구와 같게 '공시 다음 거래일 시가' 진입만: 10시 이후·시가 대비 +3% 넘게 오른 종목은 제외.
     반환 dict는 analyze() 결과와 같은 모양(매수 루프 공용). 나쁜 공시 거르기는 호출한 쪽에서 공통으로.
+    preopen=True (11/30): 장 시작 전 동시호가 주문용 — 시가가 아직 없으니 시가 관련 검사 생략, price=현재가(장전엔 전일 종가).
     """
     if not bi or now.hour * 100 + now.minute >= BUYBACK_LAST_HHMM:
         return []
@@ -6701,15 +6702,15 @@ def _buyback_candidates(bi: dict, now: datetime) -> list:
         except Exception as e:
             print(f"  [자사주] {name} 시세 조회 실패: {e}")
             continue
-        if price < 1000 or opn <= 0:
+        if price < 1000 or (opn <= 0 and not preopen):
             print(f"  [자사주] {name} 가격 정보 없음/저가주 — 제외"); continue
         _st = str(q.get("iscd_stat_cls_code", "") or "")
         if str(q.get("temp_stop_yn", "")).upper() == "Y" or _st in ("51", "52", "53", "58", "59"):
             print(f"  [자사주] {name} 관리·투자경고/위험·거래정지·단기과열(상태 {_st}) — 제외"); continue
         if mcap and mcap < BUYBACK_MIN_MCAP_EOK:
             print(f"  [자사주] {name} 시총 {mcap:,.0f}억 < {BUYBACK_MIN_MCAP_EOK}억 — 제외"); continue
-        from_open = (price / opn - 1) * 100
-        if from_open > BUYBACK_MAX_FROM_OPEN:
+        from_open = (price / opn - 1) * 100 if opn > 0 else 0.0
+        if not preopen and from_open > BUYBACK_MAX_FROM_OPEN:
             print(f"  [자사주] {name} 시가 대비 +{from_open:.1f}% — 시가 진입 아님, 제외"); continue
         try:   # 공시 직전 20거래일 수익률 (어제 종가 ÷ 21거래일 전 종가)
             _ch = [r for r in (_kis.get_daily_chart(code, months=3) or []) if str(r.get("stck_bsop_date", "")) < today]
@@ -6727,6 +6728,113 @@ def _buyback_candidates(bi: dict, now: datetime) -> list:
         })
         time.sleep(0.15)
     return out
+
+
+# 장전 동시호가 주문 시간 = 그날 개장 30분 전 ~ 1분 전 (평소 08:30~08:59, 수능일 등 늦은 개장은 _market_hours 기준)
+PREOPEN_FROM_OPEN_MIN = 30
+PREOPEN_STOP_BEFORE_MIN = 1
+
+
+def run_preopen_buyback():
+    """11/30 회장 "손실은 줄이고 수익은 극대화" — 자사주 후보를 장 시작 전 동시호가(08:30~09:00)에 시장가 주문 → 시가에 체결.
+    근거: 자가학습/34_bb_optimize.py — 시가에 사면 2020제외 1건당 +1.65%, 지난주 실제처럼 시가+1.7%면 −0.10%(수익 0).
+    --premarket(08:50) job 맨 앞에서 실행. 모의서버가 장전 주문을 거부하면 기록 없이 끝 → 09:00 '무기 먼저' 회차가 평소대로 삼.
+    매수가는 아직 모르니 전일 종가로 임시 기록(preopen_pending) → 장 시작 후 reconcile_positions가 실제 평균단가로 고침.
+    """
+    now = _now_kst()
+    _o = _market_hours(now)[0]
+    _open_dt = now.replace(hour=_o // 100, minute=_o % 100, second=0, microsecond=0)
+    _mins_to_open = (_open_dt - now).total_seconds() / 60
+    if not _is_trading_day(now) or not (PREOPEN_STOP_BEFORE_MIN <= _mins_to_open <= PREOPEN_FROM_OPEN_MIN):
+        print(f"[장전 자사주] 시간 아님({now.strftime('%H:%M')}) — 건너뜀 (09:00 회차가 처리)")
+        return
+    if not (BUYBACK_ENABLED and AUTO_TRADE_ENABLED):
+        print("[장전 자사주] 자사주 무기 또는 자동매매 꺼짐 — 건너뜀"); return
+    client = get_trading_client()
+    if not client.available():
+        print("[장전 자사주] 매매 키 없음 — 건너뜀"); return
+    mode_tag = client.mode_tag()
+    pos = load_positions()
+    today = _today_str()
+    if pos.get("halted") or pos.get("halted_until_date") == today:
+        print("[장전 자사주] 정지 중 — 건너뜀"); return
+    should_halt, _why = _check_emergency_stop(pos)
+    if should_halt:
+        print(f"[장전 자사주] 비상정지 조건({_why}) — 건너뜀 (09:00 회차가 알림)"); return
+    if not BUYBACK_IGNORE_RISK:
+        try:
+            _m = get_market_mood(); _f = get_fear_greed(_m) if _m else {"score": 50}
+            if calculate_market_risk(_m, _f)["qty_factor"] == 0.0:
+                print("[장전 자사주] 시장 위험 정지 — 건너뜀"); return
+        except Exception as e:
+            print(f"[장전 자사주] 시장 위험 계산 실패 — 건너뜀: {e}"); return
+    held_bb = sum(1 for p in pos.get("positions", {}).values() if p.get("strategy") == "buyback")
+    room = BUYBACK_MAX_HELD - held_bb
+    if room <= 0:
+        print(f"[장전 자사주] 이미 {held_bb}종목 보유(최대 {BUYBACK_MAX_HELD}) — 추가 안 함"); return
+    try:
+        bi = dart_recent_bi(BAD_DART_DAYS)
+    except Exception as e:
+        print(f"[장전 자사주] 공시 수집 실패 — 건너뜀: {e}"); return
+    if bi.pop("_failed_pages", 0):
+        print("[장전 자사주] 공시 조회 일부 실패 — 건너뜀 (09:00 회차가 다시 시도)"); return
+    excl = set(pos.get("positions", {}).keys()) | {h.get("code") for h in pos.get("history", [])
+                                                    if h.get("date") == today and h.get("side") == "buy"}
+    cd = pos.get("loss_cooldown", {})
+    cands = []
+    for c in _buyback_candidates(bi, now, preopen=True):
+        code = c["ticker"].split(".")[0]
+        if code in excl or (cd.get(code) and today < cd[code]):
+            continue
+        _bad = bad_dart_reason(bi.get(code, []))
+        if _bad:
+            print(f"[나쁜 공시] {c['name']} 매수 안 함 — {_bad}"); continue
+        cands.append(c)
+    cands.sort(key=lambda c: c.get("pre20", 0))          # 많이 빠진 순
+    daily = _ensure_daily(pos, today)
+    cands = cands[:max(0, min(room, SWING_MAX_DAILY_BUY - daily["buy_count"]))]
+    if not cands:
+        print("[장전 자사주] 오늘 후보 없음"); return
+    print(f"[장전 자사주] 동시호가 주문 후보 {len(cands)}개: {', '.join(c['name'] for c in cands)}")
+    done, rejected = [], []
+    for s in cands:
+        code = s["ticker"].split(".")[0]
+        price = s["price"]                                  # 장전 = 전일 종가(임시)
+        qty = max(1, int(INVEST_PER_STOCK / price))
+        amt = price * qty
+        if daily["buy_amount"] + amt > SWING_MAX_DAILY_AMT:
+            print(f"  [장전 자사주] {s['name']} 일일 금액 한도 — 중단"); break
+        res = client.buy(code, qty)
+        if not res.get("ok"):
+            rejected.append(f"{s['name']}: {res.get('msg', '')}")
+            print(f"  [장전 자사주] {s['name']} 주문 거부: {res.get('msg', '')}")
+            continue
+        _t = _now_kst().strftime("%H:%M")
+        pos["positions"][code] = {
+            "name": s["name"], "qty": qty, "buy_price": price, "buy_date": today, "buy_time": _t,
+            "buy_amount": amt, "partial_sold": False, "score": 0, "swing_score": 0,
+            "sector": s.get("sector", ""), "order_no": res.get("order_no", ""),
+            "strategy": "buyback", "buyback_date": s.get("buyback_date", ""), "pre20": s.get("pre20"),
+            "exit_rule": "buyback" if BUYBACK_OWN_EXIT else "swing",
+            "preopen_pending": True,        # 체결가 확인 전(전일 종가로 임시 기록)
+        }
+        pos["history"].append({
+            "date": today, "time": _t, "side": "buy", "code": code, "name": s["name"],
+            "qty": qty, "price": price, "amount": amt,
+            "reason": f"자사주 매입 공시 {s.get('buyback_date', '')} (장전 동시호가)",
+            "sector": s.get("sector", ""), "strategy": "buyback", "tag": "🏦 자사주 매입", "preopen": True,
+        })
+        daily["buy_count"] += 1; daily["buy_amount"] += amt; daily["trade_count"] += 1
+        save_positions(pos)   # 주문 접수 즉시 저장 — 뒤에서 오류가 나도 기록은 남아 09:00 회차 중복 매수 방지
+        done.append(f"{s['name']} {qty}주 (공시 전 20일 {s.get('pre20', 0):+.0f}%)")
+    save_positions(pos)
+    if done:
+        tg_send(f"🌅 <b>{mode_tag} 장전 동시호가 매수 주문</b> — 09:00 시가에 체결 예정\n"
+                + "\n".join(f"• 🏦 {d}" for d in done)
+                + "\n<i>체결가는 장 시작 후 실제 평균단가로 자동 보정</i>")
+    if rejected:
+        tg_send(f"⚠️ {mode_tag} 장전 주문 거부 {len(rejected)}건 — 09:00 회차에서 다시 시도\n"
+                + "\n".join(f"• {r[:80]}" for r in rejected))
 
 
 class _SkipCandidateLog(Exception):
@@ -7513,12 +7621,45 @@ def reconcile_positions(client, pos) -> list:
     except Exception as e:
         print(f"  [reconcile] 잔고조회 오류(스킵): {e}")
         return []
-    if not bal or not bal.get("positions"):
+    if not bal or not isinstance(bal.get("positions"), list):   # 11/30: 조회 실패만 건너뜀(빈 잔고여도 장전 미체결 정리는 해야 함)
         return []
     today = _today_str()
     seen = pos.setdefault("reconcile_seen", {})   # 종목별 알림 하루 1회(도배 방지)
     added = []
     _diag = True
+    # 11/30 장전 동시호가 주문분: 실제 체결가로 매수가 보정 / 주문한 날 장 마감까지 잔고에 없으면 미체결(거래소가 자동 취소)로 보고 기록 삭제
+    #   (09:10에 지우면 늦은 체결이 '모르는 종목'으로 재편입돼 자사주 전용 매도 규칙이 빠짐 — 11/30 검토봇 지적)
+    _bal_map = {str(it.get("pdno", "")).strip(): it for it in bal["positions"] if isinstance(it, dict)}
+    _nowk = _now_kst()
+    _changed = False
+    for _code, _p in list(pos["positions"].items()):
+        if not _p.get("preopen_pending"):
+            continue
+        _it = _bal_map.get(_code)
+        _q = int(_safe_float(_it.get("hldg_qty"))) if _it else 0
+        _avg = _safe_float(_it.get("pchs_avg_pric")) if _it else 0
+        if _q > 0 and _avg > 0:
+            print(f"  [reconcile] {_p.get('name', _code)} 장전 주문 체결 확인 — 매수가 {_p['buy_price']:,.0f}(전일종가)→{_avg:,.0f}")
+            _p.update(buy_price=_avg, qty=_q, buy_amount=_avg * _q)
+            _p.pop("preopen_pending", None)
+            _changed = True
+            for _h in reversed(pos.get("history", [])):
+                if _h.get("code") == _code and _h.get("side") == "buy" and _h.get("preopen") and _h.get("date") == _p.get("buy_date"):
+                    _h.update(price=_avg, qty=_q, amount=_avg * _q); break
+        elif (_p.get("buy_date", today) < today
+              or (_p.get("buy_date") == today and _nowk.hour * 100 + _nowk.minute > _market_hours(_nowk)[1])):
+            print(f"  [reconcile] {_p.get('name', _code)} 장전 주문이 주문일 장 마감까지 미체결 — 기록 삭제")
+            pos["positions"].pop(_code, None)
+            _changed = True
+            for _h in reversed(pos.get("history", [])):
+                if _h.get("code") == _code and _h.get("side") == "buy" and _h.get("preopen") and _h.get("date") == _p.get("buy_date"):
+                    _h["unfilled"] = True; break
+            try:
+                tg_send(f"⚠️ 장전 동시호가 주문 미체결: {_p.get('name', _code)} — 장 마감으로 주문 자동 취소, 기록 삭제(돈은 안 나감)")
+            except Exception:
+                pass
+    if _changed:
+        save_positions(pos)   # 보유 0개가 돼도 반드시 저장(아래 'if pos["positions"]' 저장에 의존하지 않음)
     for item in bal["positions"]:
         if not isinstance(item, dict):
             continue
@@ -7618,6 +7759,9 @@ def run_auto_sell():
 
     for code in list(pos["positions"].keys()):
         p = pos["positions"][code]
+        if p.get("preopen_pending"):   # 11/30 장전 주문 체결가 확인 전(전일 종가 임시 매수가) — 손절·청산 판단 안 함
+            print(f"  [자동매도] {p.get('name','?')}({code}) 장전 주문 체결가 확인 전 — 매도 판단 건너뜀")
+            continue
         # 시세 조회 (실전 KIS API — 모의/실전 모두 동일 시세)
         info = _kis.get_price(code) if _kis.available() else {}
         cur_price = _safe_float(info.get("stck_prpr")) if info else 0
@@ -9369,6 +9513,8 @@ if __name__ == "__main__":
                 # 매수 쪽 예외로 프로세스가 죽으면 앞에서 끝난 매도 기록(positions.json)이 커밋 안 됨 → 알리고 정상 종료
                 import traceback; traceback.print_exc()
                 tg_send("⚠️ <b>자동매수 오류</b> (매도점검·기록은 저장됨)\n" + str(_e)[:300])
+        elif mode == "--preopen":
+            run_preopen_buyback()   # 11/30 장전 동시호가 자사주 주문 (--premarket job 맨 앞에서 호출)
         elif mode == "--autosell":
             run_auto_sell()
         elif mode == "--ccstrlog":
