@@ -150,5 +150,29 @@
     "emoji": "✅",
     "title": "DART ✅ GS건설 🏠",
     "detail": "단일판매ㆍ공급계약체결              "
+  },
+  {
+    "time": "2026-11-30T13:32:59.657273+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "📰",
+    "title": "DART 📰 한화솔루션 🏠",
+    "detail": "대규모기업집단현황공시[분기별공시(개별회사용)]"
+  },
+  {
+    "time": "2026-11-30T13:32:59.657702+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "📰",
+    "title": "DART 📰 삼성전자 🏠",
+    "detail": "임원ㆍ주요주주특정증권등소유상황보고서"
+  },
+  {
+    "time": "2026-11-30T13:32:59.658159+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "✅",
+    "title": "DART ✅ LIG디펜스앤에어로스페이스",
+    "detail": "[기재정정]단일판매ㆍ공급계약체결              "
   }
 ]
