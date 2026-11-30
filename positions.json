@@ -84,6 +84,24 @@
       "buyback_date": "20261124",
       "pre20": -15.4,
       "exit_rule": "buyback"
+    },
+    "005870": {
+      "name": "휴니드테크놀러지스",
+      "qty": 247,
+      "buy_price": 4035,
+      "buy_date": "2026-12-01",
+      "buy_time": "08:51",
+      "buy_amount": 996645,
+      "partial_sold": false,
+      "score": 0,
+      "swing_score": 0,
+      "sector": "자사주 매입",
+      "order_no": "0000002072",
+      "strategy": "buyback",
+      "buyback_date": "20261130",
+      "pre20": -17.7,
+      "exit_rule": "buyback",
+      "preopen_pending": true
     }
   },
   "history": [
@@ -1697,6 +1715,21 @@
       "sector": "자사주 매입",
       "strategy": "buyback",
       "tag": "🏦 자사주 매입"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "08:51",
+      "side": "buy",
+      "code": "005870",
+      "name": "휴니드테크놀러지스",
+      "qty": 247,
+      "price": 4035,
+      "amount": 996645,
+      "reason": "자사주 매입 공시 20261130 (장전 동시호가)",
+      "sector": "자사주 매입",
+      "strategy": "buyback",
+      "tag": "🏦 자사주 매입",
+      "preopen": true
     }
   ],
   "daily": {
@@ -2119,6 +2152,11 @@
       "buy_count": 0,
       "buy_amount": 0,
       "trade_count": 0
+    },
+    "2026-12-01": {
+      "buy_count": 1,
+      "buy_amount": 996645,
+      "trade_count": 1
     }
   },
   "loss_cooldown": {
