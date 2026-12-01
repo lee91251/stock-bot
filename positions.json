@@ -88,10 +88,10 @@
     "005870": {
       "name": "휴니드테크놀러지스",
       "qty": 247,
-      "buy_price": 4035,
+      "buy_price": 3980.728,
       "buy_date": "2026-12-01",
       "buy_time": "08:51",
-      "buy_amount": 996645,
+      "buy_amount": 983239.816,
       "partial_sold": false,
       "score": 0,
       "swing_score": 0,
@@ -100,8 +100,7 @@
       "strategy": "buyback",
       "buyback_date": "20261130",
       "pre20": -17.7,
-      "exit_rule": "buyback",
-      "preopen_pending": true
+      "exit_rule": "buyback"
     }
   },
   "history": [
@@ -1723,8 +1722,8 @@
       "code": "005870",
       "name": "휴니드테크놀러지스",
       "qty": 247,
-      "price": 4035,
-      "amount": 996645,
+      "price": 3980.728,
+      "amount": 983239.816,
       "reason": "자사주 매입 공시 20261130 (장전 동시호가)",
       "sector": "자사주 매입",
       "strategy": "buyback",
