@@ -1,0 +1,35 @@
+name: 해외 주간 점검 (해외 전용)
+
+# 12/1 신설 — 국내 매매와 무관한 해외 투자용 주간 알림. 매주 월 08:00 KST 텔레그램 2통 (읽기 전용, 커밋 안 함).
+# 1통째 = overseas/weekly_check.py 계산 / 2통째 = 비밀값 OVERSEAS_OUTLOOK + OVERSEAS_CHANGES (Claude가 보고서 원문 그대로 갱신)
+on:
+  schedule:
+    - cron: "0 23 * * 0"   # 일 23:00 UTC = 월 08:00 KST (GitHub 사정으로 수십 분 늦을 수 있음)
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "1이면 제목에 [서버 시험] 표시"
+        default: "1"
+
+permissions:
+  contents: read
+
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: 계산 + 텔레그램 2통
+        env:
+          TELEGRAM_TOKEN:   ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          OVERSEAS_TEST:    ${{ github.event.inputs.test }}
+          OVERSEAS_OUTLOOK: ${{ secrets.OVERSEAS_OUTLOOK }}   # 보고서 원문 정리 (공개 저장소라 파일 대신 비밀값)
+          OVERSEAS_CHANGES: ${{ secrets.OVERSEAS_CHANGES }}   # 이번 주 바뀐 의견 ('없음'이면 칸 생략)
+        run: python -u overseas/send_weekly.py
