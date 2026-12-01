@@ -1,37 +1,5 @@
 [
   {
-    "time": "2026-11-30T12:47:54.742433+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ 한미반도체",
-    "detail": "[기재정정]신규시설투자등(자율공시)              "
-  },
-  {
-    "time": "2026-11-30T13:06:40.786992+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 GS건설 🏠",
-    "detail": "대규모기업집단현황공시[분기별공시(개별회사용)]"
-  },
-  {
-    "time": "2026-11-30T13:18:05.729989+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 롯데에너지머티리얼즈 🏠",
-    "detail": "대규모기업집단현황공시[분기별공시(개별회사용)]"
-  },
-  {
-    "time": "2026-11-30T13:21:18.800477+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ GS건설 🏠",
-    "detail": "단일판매ㆍ공급계약체결              "
-  },
-  {
     "time": "2026-11-30T13:32:59.657273+09:00",
     "category": "disclosure",
     "level": "info",
@@ -161,6 +129,14 @@
   },
   {
     "time": "2026-12-01T12:33:12.199194+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "📰",
+    "title": "DART 📰 삼성전자 🏠",
+    "detail": "임원ㆍ주요주주특정증권등소유상황보고서"
+  },
+  {
+    "time": "2026-12-01T13:24:26.752467+09:00",
     "category": "disclosure",
     "level": "info",
     "emoji": "📰",
