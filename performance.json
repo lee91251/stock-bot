@@ -35,56 +35,6 @@
   },
   "recommendations": [
     {
-      "date": "2026-09-04",
-      "month": "2026-09",
-      "ticker": "015760.KS",
-      "name": "한국전력",
-      "price": 32450.0,
-      "score": 119,
-      "buy_signal": false,
-      "result": null
-    },
-    {
-      "date": "2026-09-04",
-      "month": "2026-09",
-      "ticker": "102940.KQ",
-      "name": "코오롱생명과학",
-      "price": 14560.0,
-      "score": 108,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-09-04",
-      "month": "2026-09",
-      "ticker": "037710.KS",
-      "name": "광주신세계",
-      "price": 34900.0,
-      "score": 105,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-09-04",
-      "month": "2026-09",
-      "ticker": "078150.KQ",
-      "name": "HB테크놀러지",
-      "price": 1820.0,
-      "score": 104,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-09-04",
-      "month": "2026-09",
-      "ticker": "037350.KQ",
-      "name": "성도이엔지",
-      "price": 6990.0,
-      "score": 104,
-      "buy_signal": true,
-      "result": null
-    },
-    {
       "date": "2026-09-07",
       "month": "2026-09",
       "ticker": "016880.KS",
@@ -3030,6 +2980,56 @@
       "ticker": "037460.KQ",
       "name": "삼지전자",
       "price": 25250.0,
+      "score": 103,
+      "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-12-03",
+      "month": "2026-12",
+      "ticker": "073240.KS",
+      "name": "금호타이어",
+      "price": 4930.0,
+      "score": 118,
+      "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-12-03",
+      "month": "2026-12",
+      "ticker": "472850.KQ",
+      "name": "폰드그룹",
+      "price": 3620.0,
+      "score": 114,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-03",
+      "month": "2026-12",
+      "ticker": "381970.KS",
+      "name": "KG모빌리티플랫폼",
+      "price": 5160.0,
+      "score": 111,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-03",
+      "month": "2026-12",
+      "ticker": "015760.KS",
+      "name": "한국전력",
+      "price": 26250.0,
+      "score": 106,
+      "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-12-03",
+      "month": "2026-12",
+      "ticker": "069620.KS",
+      "name": "대웅제약",
+      "price": 92500.0,
       "score": 103,
       "buy_signal": false,
       "result": null
