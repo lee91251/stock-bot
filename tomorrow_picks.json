@@ -1,64 +1,23 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-01T15:45:42.665108",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-02T15:44:55.299939",
   "source_phase": "close_summary",
   "picks": [
     {
-      "code": "018880",
-      "name": "한온시스템",
-      "sector": "자동차",
-      "score_bonus": 8,
-      "today_change": 8.18,
-      "today_vol_ratio": 334.0,
-      "today_score": 63,
-      "reasons": [
-        "오늘 +8.2% 마감",
-        "거래량 평균 +334%",
-        "스윙점수 63"
-      ],
-      "source": "close_summary"
-    },
-    {
-      "code": "200670",
-      "name": "휴메딕스",
+      "code": "259630",
+      "name": "엠플러스",
       "sector": "기타",
-      "score_bonus": 4,
-      "today_change": 4.1,
-      "today_vol_ratio": 330.0,
-      "today_score": 54,
+      "score_bonus": 7,
+      "today_change": 6.74,
+      "today_vol_ratio": 1419.0,
+      "today_score": 52,
       "reasons": [
-        "오늘 +4.1% 마감",
-        "거래량 평균 +330%",
-        "스윙점수 54"
+        "오늘 +6.7% 마감",
+        "거래량 평균 +1419%",
+        "스윙점수 52"
       ],
       "source": "close_summary"
     }
   ],
-  "sector_weights": {
-    "반도체": 5,
-    "IT": 5,
-    "통신": 3,
-    "AI": 3,
-    "에너지": 1,
-    "정유": 1,
-    "바이오": -1,
-    "제약": -1,
-    "헬스": -1,
-    "조선": 3,
-    "방산": 3,
-    "기계": 3,
-    "자동차": 1,
-    "유통": 1
-  },
-  "us_etf_changes": {
-    "SOXX": 5.04,
-    "XLK": 2.26,
-    "XLF": -0.09,
-    "XLE": 1.42,
-    "XLV": -1.39,
-    "XLI": 1.82,
-    "XLB": -0.29,
-    "XLY": 0.92
-  },
-  "sector_updated_at": "2026-12-02T06:01:15.611345"
+  "sector_weights": {}
 }
