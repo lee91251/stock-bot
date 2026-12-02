@@ -1,45 +1,5 @@
 [
   {
-    "time": "2026-12-01T14:03:17.651379+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 삼성전자 🏠",
-    "detail": "임원ㆍ주요주주특정증권등소유상황보고서"
-  },
-  {
-    "time": "2026-12-01T14:03:17.651690+09:00",
-    "category": "disclosure",
-    "level": "warning",
-    "emoji": "⚠️",
-    "title": "DART ⚠️ LG에너지솔루션",
-    "detail": "[기재정정]유상증자결정(종속회사의주요경영사항)              "
-  },
-  {
-    "time": "2026-12-01T14:18:16.451585+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 삼성전자 🏠",
-    "detail": "임원ㆍ주요주주특정증권등소유상황보고서"
-  },
-  {
-    "time": "2026-12-01T15:03:46.509196+09:00",
-    "category": "disclosure",
-    "level": "warning",
-    "emoji": "⚠️",
-    "title": "DART ⚠️ LG화학 🏠",
-    "detail": "[기재정정]유상증자결정(종속회사의주요경영사항)              "
-  },
-  {
-    "time": "2026-12-01T15:06:58.189475+09:00",
-    "category": "disclosure",
-    "level": "warning",
-    "emoji": "⚠️",
-    "title": "DART ⚠️ LG화학 🏠",
-    "detail": "[기재정정]유상증자결정(종속회사의주요경영사항)              "
-  },
-  {
     "time": "2026-12-02T06:01:14.552289+09:00",
     "category": "briefing",
     "level": "info",
@@ -86,5 +46,13 @@
     "emoji": "✅",
     "title": "DART ✅ OCI홀딩스",
     "detail": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)              "
+  },
+  {
+    "time": "2026-12-03T06:01:02.801586+09:00",
+    "category": "briefing",
+    "level": "info",
+    "emoji": "🌙",
+    "title": "미국 마감",
+    "detail": "S&P -0.04% / 나스닥 -0.45% / VIX 18.20 / 환율 1,327원 · 📊 미국 혼조 — 코스피 횡보 가능성. 개별 종목 대응 집중."
   }
 ]
