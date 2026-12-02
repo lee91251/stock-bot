@@ -79,9 +79,14 @@ try:
 except Exception as e:
     notes.append(f"경고등 자료 실패(미확인): {e}")
 
-# 적립 타이밍 (미국 휴장일은 반영 안 함 — 평일 기준)
+# 적립 타이밍 — 미국 휴장일 반영(뉴욕증권거래소 공식 표 nyse.com/trade/hours-calendars, 12/2 확인. 2029년부터는 표 추가 필요)
+NYSE_HOLIDAYS = {dt.date.fromisoformat(x) for x in [
+    "2026-01-01", "2026-01-19", "2026-02-16", "2026-04-03", "2026-05-25", "2026-06-19", "2026-07-03", "2026-09-07", "2026-11-26", "2026-12-25",
+    "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18", "2027-07-05", "2027-09-06", "2027-11-25", "2027-12-24",
+    "2028-01-17", "2028-02-21", "2028-04-14", "2028-05-29", "2028-06-19", "2028-07-04", "2028-09-04", "2028-11-23", "2028-12-25"]}
 mon = today - dt.timedelta(days=today.weekday()); fri = mon + dt.timedelta(days=4)
-days = [mon + dt.timedelta(days=i) for i in range(-10, 25)]; bd = [x for x in days if x.weekday() < 5]
+days = [mon + dt.timedelta(days=i) for i in range(-10, 25)]; bd = [x for x in days if x.weekday() < 5 and x not in NYSE_HOLIDAYS]
+if today.year > 2028: notes.append("⚠️ 미국 휴장일 표가 2028년까지뿐 — 갱신 필요")
 last_bd = [x for i, x in enumerate(bd[:-1]) if bd[i + 1].month != x.month]
 me_this = [x for x in last_bd if mon <= x <= fri]
 first3 = [x for x in bd if x.month == today.month][:3]
@@ -92,7 +97,7 @@ elif any(mon <= x <= fri for x in first3):
     tim = f"{first3[-1].month}/{first3[-1].day}({'월화수목금'[first3[-1].weekday()]})까지 유리 (월초)"
 else:
     tim = "이번 주는 아무 때나 (월말·월초 아님)"
-notes.append("적립 타이밍: " + tim + " (미국 휴장일 미반영)")
+notes.append("적립 타이밍: " + tim + " (미국 휴장일 반영)")
 
 # 채점표: 기관 S&P500 2027 목표 (해외리포트/전망_채점표.md)
 tg = {"모건스탠리": 8700, "UBS": 8200, "JP모건 PB": 8600, "신한(평균)": 8300}
