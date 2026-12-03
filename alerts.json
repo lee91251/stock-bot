@@ -1,21 +1,5 @@
 [
   {
-    "time": "2026-12-02T08:52:30.252981+09:00",
-    "category": "briefing",
-    "level": "info",
-    "emoji": "🔔",
-    "title": "장 시작 전",
-    "detail": "코스피 +0.00% / VIX 19.3 / 공포탐욕 55(중립)"
-  },
-  {
-    "time": "2026-12-02T09:03:24.315951+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 삼성전자 🏠",
-    "detail": "임원ㆍ주요주주특정증권등소유상황보고서"
-  },
-  {
     "time": "2026-12-02T10:48:10.577224+09:00",
     "category": "disclosure",
     "level": "info",
@@ -54,5 +38,13 @@
     "emoji": "🔔",
     "title": "장 시작 전",
     "detail": "코스피 +0.00% / VIX 18.4 / 공포탐욕 50(중립)"
+  },
+  {
+    "time": "2026-12-03T09:27:50.585407+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "✅",
+    "title": "DART ✅ 한화시스템",
+    "detail": "단일판매ㆍ공급계약체결              "
   }
 ]
