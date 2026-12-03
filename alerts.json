@@ -1,13 +1,5 @@
 [
   {
-    "time": "2026-12-02T13:56:55.455584+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ OCI홀딩스",
-    "detail": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)              "
-  },
-  {
     "time": "2026-12-03T06:01:02.801586+09:00",
     "category": "briefing",
     "level": "info",
@@ -54,5 +46,13 @@
     "emoji": "📰",
     "title": "DART 📰 한화오션 🏠",
     "detail": "특수관계인과의내부거래"
+  },
+  {
+    "time": "2026-12-04T06:00:59.460743+09:00",
+    "category": "briefing",
+    "level": "info",
+    "emoji": "🌙",
+    "title": "미국 마감",
+    "detail": "S&P +0.06% / 나스닥 +0.34% / VIX 18.58 / 환율 1,318원 · 📊 미국 혼조 — 코스피 횡보 가능성. 개별 종목 대응 집중."
   }
 ]
