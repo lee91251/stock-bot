@@ -1,13 +1,5 @@
 [
   {
-    "time": "2026-12-03T13:27:04.839129+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 한화오션 🏠",
-    "detail": "특수관계인과의내부거래"
-  },
-  {
     "time": "2026-12-04T06:00:59.460743+09:00",
     "category": "briefing",
     "level": "info",
@@ -46,5 +38,13 @@
     "emoji": "🚨",
     "title": "위험 등급 상승: 안전 → 주의",
     "detail": "35/100 · 매수량 25% 축소 · 공포탐욕 35 공포 · 코스피 -2.0% 급락"
+  },
+  {
+    "time": "2026-12-04T13:47:53.922993+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "✅",
+    "title": "DART ✅ 현대건설",
+    "detail": "단일판매ㆍ공급계약체결              "
   }
 ]
