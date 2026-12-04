@@ -1,13 +1,5 @@
 [
   {
-    "time": "2026-12-03T09:27:50.585407+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ 한화시스템",
-    "detail": "단일판매ㆍ공급계약체결              "
-  },
-  {
     "time": "2026-12-03T09:51:16.615676+09:00",
     "category": "disclosure",
     "level": "info",
@@ -46,5 +38,13 @@
     "emoji": "🔔",
     "title": "장 시작 전",
     "detail": "코스피 +0.00% / VIX 18.5 / 공포탐욕 50(중립)"
+  },
+  {
+    "time": "2026-12-04T09:33:11.690027+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "✅",
+    "title": "DART ✅ 한화시스템",
+    "detail": "단일판매ㆍ공급계약체결              "
   }
 ]
