@@ -46,5 +46,21 @@
     "emoji": "✅",
     "title": "DART ✅ 현대건설",
     "detail": "단일판매ㆍ공급계약체결              "
+  },
+  {
+    "time": "2026-12-04T14:11:16.160426+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "✅",
+    "title": "DART ✅ NC",
+    "detail": "[기재정정]단일판매ㆍ공급계약체결              "
+  },
+  {
+    "time": "2026-12-04T14:11:16.160823+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "✅",
+    "title": "DART ✅ DL이앤씨",
+    "detail": "단일판매ㆍ공급계약체결              "
   }
 ]
