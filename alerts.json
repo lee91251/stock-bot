@@ -1,66 +1,10 @@
 [
   {
-    "time": "2026-12-04T06:00:59.460743+09:00",
+    "time": "2026-12-07T06:01:05.862722+09:00",
     "category": "briefing",
     "level": "info",
     "emoji": "🌙",
     "title": "미국 마감",
-    "detail": "S&P +0.06% / 나스닥 +0.34% / VIX 18.58 / 환율 1,318원 · 📊 미국 혼조 — 코스피 횡보 가능성. 개별 종목 대응 집중."
-  },
-  {
-    "time": "2026-12-04T08:52:31.687300+09:00",
-    "category": "briefing",
-    "level": "info",
-    "emoji": "🔔",
-    "title": "장 시작 전",
-    "detail": "코스피 +0.00% / VIX 18.5 / 공포탐욕 50(중립)"
-  },
-  {
-    "time": "2026-12-04T09:33:11.690027+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ 한화시스템",
-    "detail": "단일판매ㆍ공급계약체결              "
-  },
-  {
-    "time": "2026-12-04T12:12:00.459801+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 삼성전자 🏠",
-    "detail": "임원ㆍ주요주주특정증권등소유상황보고서"
-  },
-  {
-    "time": "2026-12-04T12:18:57.612599+09:00",
-    "category": "risk",
-    "level": "danger",
-    "emoji": "🚨",
-    "title": "위험 등급 상승: 안전 → 주의",
-    "detail": "35/100 · 매수량 25% 축소 · 공포탐욕 35 공포 · 코스피 -2.0% 급락"
-  },
-  {
-    "time": "2026-12-04T13:47:53.922993+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ 현대건설",
-    "detail": "단일판매ㆍ공급계약체결              "
-  },
-  {
-    "time": "2026-12-04T14:11:16.160426+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ NC",
-    "detail": "[기재정정]단일판매ㆍ공급계약체결              "
-  },
-  {
-    "time": "2026-12-04T14:11:16.160823+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ DL이앤씨",
-    "detail": "단일판매ㆍ공급계약체결              "
+    "detail": "S&P -1.47% / 나스닥 -2.37% / VIX 21.67 / 환율 1,318원 · 📊 미국 혼조 — 코스피 횡보 가능성. 개별 종목 대응 집중."
   }
 ]
