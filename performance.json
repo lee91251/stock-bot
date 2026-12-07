@@ -35,56 +35,6 @@
   },
   "recommendations": [
     {
-      "date": "2026-09-09",
-      "month": "2026-09",
-      "ticker": "015760.KS",
-      "name": "한국전력",
-      "price": 34100.0,
-      "score": 118,
-      "buy_signal": false,
-      "result": null
-    },
-    {
-      "date": "2026-09-09",
-      "month": "2026-09",
-      "ticker": "095570.KS",
-      "name": "AJ네트웍스",
-      "price": 4170.0,
-      "score": 108,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-09-09",
-      "month": "2026-09",
-      "ticker": "019010.KQ",
-      "name": "베뉴지",
-      "price": 4650.0,
-      "score": 106,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-09-09",
-      "month": "2026-09",
-      "ticker": "005720.KS",
-      "name": "넥센",
-      "price": 5910.0,
-      "score": 103,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-09-09",
-      "month": "2026-09",
-      "ticker": "234080.KS",
-      "name": "JW생명과학",
-      "price": 11110.0,
-      "score": 103,
-      "buy_signal": false,
-      "result": null
-    },
-    {
       "date": "2026-09-10",
       "month": "2026-09",
       "ticker": "095570.KS",
@@ -3032,6 +2982,56 @@
       "price": 25250.0,
       "score": 103,
       "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-12-08",
+      "month": "2026-12",
+      "ticker": "036890.KQ",
+      "name": "진성티이씨",
+      "price": 8210.0,
+      "score": 118,
+      "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-12-08",
+      "month": "2026-12",
+      "ticker": "381970.KS",
+      "name": "KG모빌리티플랫폼",
+      "price": 5090.0,
+      "score": 111,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-08",
+      "month": "2026-12",
+      "ticker": "472850.KQ",
+      "name": "폰드그룹",
+      "price": 3535.0,
+      "score": 108,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-08",
+      "month": "2026-12",
+      "ticker": "016800.KS",
+      "name": "퍼시스",
+      "price": 23050.0,
+      "score": 105,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-08",
+      "month": "2026-12",
+      "ticker": "015760.KS",
+      "name": "한국전력",
+      "price": 25850.0,
+      "score": 104,
+      "buy_signal": true,
       "result": null
     }
   ]
