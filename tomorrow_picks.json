@@ -1,50 +1,38 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-04T15:43:54.792942",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-07T15:45:31.775616",
   "source_phase": "close_summary",
   "picks": [
     {
-      "code": "003240",
-      "name": "태광산업",
+      "code": "078930",
+      "name": "GS",
       "sector": "기타",
-      "score_bonus": 4,
-      "today_change": 4.28,
-      "today_vol_ratio": 272.0,
-      "today_score": 59,
+      "score_bonus": 10,
+      "today_change": 11.25,
+      "today_vol_ratio": 221.0,
+      "today_score": 51,
       "reasons": [
-        "오늘 +4.3% 마감",
-        "거래량 평균 +272%",
-        "스윙점수 59"
+        "오늘 +11.2% 마감",
+        "거래량 평균 +221%",
+        "스윙점수 51"
+      ],
+      "source": "close_summary"
+    },
+    {
+      "code": "032190",
+      "name": "다우데이타",
+      "sector": "기타",
+      "score_bonus": 8,
+      "today_change": 7.94,
+      "today_vol_ratio": 321.0,
+      "today_score": 61,
+      "reasons": [
+        "오늘 +7.9% 마감",
+        "거래량 평균 +321%",
+        "스윙점수 61"
       ],
       "source": "close_summary"
     }
   ],
-  "sector_weights": {
-    "반도체": -5,
-    "IT": -5,
-    "통신": -5,
-    "AI": -5,
-    "바이오": 3,
-    "제약": 3,
-    "헬스": 3,
-    "조선": -1,
-    "방산": -1,
-    "기계": -1,
-    "화학": 1,
-    "소재": 1,
-    "철강": 1,
-    "자동차": -1,
-    "유통": -1
-  },
-  "us_etf_changes": {
-    "SOXX": -6.59,
-    "XLK": -3.76,
-    "XLF": -0.27,
-    "XLE": 0.13,
-    "XLV": 1.57,
-    "XLI": -0.96,
-    "XLB": 0.75,
-    "XLY": -0.68
-  },
-  "sector_updated_at": "2026-12-07T06:01:07.577884"
+  "sector_weights": {}
 }
