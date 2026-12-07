@@ -102,5 +102,29 @@
     "emoji": "🚨",
     "title": "위험 등급 상승: 안전 → 주의",
     "detail": "40/100 · 매수량 25% 축소 · 공포탐욕 37 공포"
+  },
+  {
+    "time": "2026-12-07T10:09:54.583322+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "📰",
+    "title": "DART 📰 SK이노베이션 🏠",
+    "detail": "효력발생안내( 2026.11.25. 제출 증권신고서(합병) )"
+  },
+  {
+    "time": "2026-12-07T10:09:54.583750+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "📰",
+    "title": "DART 📰 SK이노베이션 🏠",
+    "detail": "투자설명서"
+  },
+  {
+    "time": "2026-12-07T10:09:54.584241+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "📰",
+    "title": "DART 📰 삼성전자 🏠",
+    "detail": "조회공시요구(풍문또는보도)              "
   }
 ]
