@@ -1,64 +1,98 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-07T15:45:31.775616",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-08T15:45:59.346897",
   "source_phase": "close_summary",
   "picks": [
     {
-      "code": "078930",
-      "name": "GS",
-      "sector": "기타",
+      "code": "004020",
+      "name": "현대제철",
+      "sector": "철강",
       "score_bonus": 10,
-      "today_change": 11.25,
-      "today_vol_ratio": 221.0,
-      "today_score": 51,
+      "today_change": 12.26,
+      "today_vol_ratio": 416.0,
+      "today_score": 56,
       "reasons": [
-        "오늘 +11.2% 마감",
-        "거래량 평균 +221%",
-        "스윙점수 51"
+        "오늘 +12.3% 마감",
+        "거래량 평균 +416%",
+        "스윙점수 56"
       ],
       "source": "close_summary"
     },
     {
-      "code": "032190",
-      "name": "다우데이타",
+      "code": "011170",
+      "name": "롯데케미칼",
+      "sector": "화학",
+      "score_bonus": 9,
+      "today_change": 9.23,
+      "today_vol_ratio": 260.0,
+      "today_score": 50,
+      "reasons": [
+        "오늘 +9.2% 마감",
+        "거래량 평균 +260%",
+        "스윙점수 50"
+      ],
+      "source": "close_summary"
+    },
+    {
+      "code": "003100",
+      "name": "선광",
       "sector": "기타",
       "score_bonus": 8,
-      "today_change": 7.94,
-      "today_vol_ratio": 321.0,
-      "today_score": 61,
+      "today_change": 7.76,
+      "today_vol_ratio": 255.0,
+      "today_score": 53,
       "reasons": [
-        "오늘 +7.9% 마감",
-        "거래량 평균 +321%",
-        "스윙점수 61"
+        "오늘 +7.8% 마감",
+        "거래량 평균 +255%",
+        "스윙점수 53"
+      ],
+      "source": "close_summary"
+    },
+    {
+      "code": "060980",
+      "name": "HL홀딩스",
+      "sector": "기타",
+      "score_bonus": 6,
+      "today_change": 6.45,
+      "today_vol_ratio": 246.0,
+      "today_score": 54,
+      "reasons": [
+        "오늘 +6.5% 마감",
+        "거래량 평균 +246%",
+        "스윙점수 54"
+      ],
+      "source": "close_summary"
+    },
+    {
+      "code": "192400",
+      "name": "쿠쿠홀딩스",
+      "sector": "기타",
+      "score_bonus": 4,
+      "today_change": 3.5,
+      "today_vol_ratio": 197.0,
+      "today_score": 55,
+      "reasons": [
+        "오늘 +3.5% 마감",
+        "거래량 평균 +197%",
+        "스윙점수 55"
+      ],
+      "source": "close_summary"
+    },
+    {
+      "code": "267980",
+      "name": "매일유업",
+      "sector": "기타",
+      "score_bonus": 4,
+      "today_change": 3.63,
+      "today_vol_ratio": 427.0,
+      "today_score": 53,
+      "reasons": [
+        "오늘 +3.6% 마감",
+        "거래량 평균 +427%",
+        "스윙점수 53"
       ],
       "source": "close_summary"
     }
   ],
-  "sector_weights": {
-    "반도체": -5,
-    "IT": -5,
-    "통신": -3,
-    "AI": -3,
-    "에너지": -1,
-    "정유": -1,
-    "조선": -3,
-    "방산": -3,
-    "기계": -3,
-    "화학": -3,
-    "소재": -3,
-    "철강": -3,
-    "자동차": -3,
-    "유통": -3
-  },
-  "us_etf_changes": {
-    "SOXX": -4.17,
-    "XLK": -2.22,
-    "XLF": -0.34,
-    "XLE": -0.65,
-    "XLV": -0.02,
-    "XLI": -2.17,
-    "XLB": -1.69,
-    "XLY": -2.18
-  },
-  "sector_updated_at": "2026-12-08T06:01:08.752619"
+  "sector_weights": {}
 }
