@@ -1748,5 +1748,32 @@
     "ok": true,
     "rejects": [],
     "warnings": []
+  },
+  {
+    "time": "2026-12-08T09:01:43.258311+09:00",
+    "side": "sell",
+    "code": "205100",
+    "name": "엑셈",
+    "ok": true,
+    "rejects": [],
+    "warnings": []
+  },
+  {
+    "time": "2026-12-08T09:01:45.642892+09:00",
+    "side": "sell",
+    "code": "042660",
+    "name": "한화오션",
+    "ok": true,
+    "rejects": [],
+    "warnings": []
+  },
+  {
+    "time": "2026-12-08T09:01:47.914952+09:00",
+    "side": "sell",
+    "code": "006060",
+    "name": "화승인더스트리",
+    "ok": true,
+    "rejects": [],
+    "warnings": []
   }
 ]
