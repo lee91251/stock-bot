@@ -1,77 +1,5 @@
 [
   {
-    "time": "2026-12-07T11:24:26.515500+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 SK이노베이션 🏠",
-    "detail": "효력발생안내( 2026.11.25. 제출 증권신고서(합병) )"
-  },
-  {
-    "time": "2026-12-07T11:24:26.516074+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 GS건설 🏠",
-    "detail": "투자판단관련주요경영사항              "
-  },
-  {
-    "time": "2026-12-07T11:33:09.583407+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 SK이노베이션 🏠",
-    "detail": "효력발생안내( 2026.11.25. 제출 증권신고서(합병) )"
-  },
-  {
-    "time": "2026-12-07T11:33:09.584137+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 GS건설 🏠",
-    "detail": "투자판단관련주요경영사항              "
-  },
-  {
-    "time": "2026-12-07T11:40:30.630870+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 SK이노베이션 🏠",
-    "detail": "효력발생안내( 2026.11.25. 제출 증권신고서(합병) )"
-  },
-  {
-    "time": "2026-12-07T11:51:47.700686+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 SK이노베이션 🏠",
-    "detail": "효력발생안내( 2026.11.25. 제출 증권신고서(합병) )"
-  },
-  {
-    "time": "2026-12-07T12:03:12.283003+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 SK이노베이션 🏠",
-    "detail": "효력발생안내( 2026.11.25. 제출 증권신고서(합병) )"
-  },
-  {
-    "time": "2026-12-07T12:09:48.862258+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 SK이노베이션 🏠",
-    "detail": "효력발생안내( 2026.11.25. 제출 증권신고서(합병) )"
-  },
-  {
-    "time": "2026-12-07T12:18:01.051116+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 SK이노베이션 🏠",
-    "detail": "효력발생안내( 2026.11.25. 제출 증권신고서(합병) )"
-  },
-  {
     "time": "2026-12-07T12:24:41.785384+09:00",
     "category": "disclosure",
     "level": "info",
@@ -310,5 +238,13 @@
     "emoji": "✅",
     "title": "위험 등급 하락: 주의 → 안전",
     "detail": "15/100 — 정상화 추세"
+  },
+  {
+    "time": "2026-12-08T12:18:42.890167+09:00",
+    "category": "risk",
+    "level": "danger",
+    "emoji": "🚨",
+    "title": "위험 등급 상승: 안전 → 주의",
+    "detail": "30/100 · 매수량 25% 축소 · 공포탐욕 35 공포"
   }
 ]
