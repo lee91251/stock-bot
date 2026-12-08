@@ -35,56 +35,6 @@
   },
   "recommendations": [
     {
-      "date": "2026-09-10",
-      "month": "2026-09",
-      "ticker": "095570.KS",
-      "name": "AJ네트웍스",
-      "price": 4170.0,
-      "score": 108,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-09-10",
-      "month": "2026-09",
-      "ticker": "019010.KQ",
-      "name": "베뉴지",
-      "price": 4650.0,
-      "score": 106,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-09-10",
-      "month": "2026-09",
-      "ticker": "069620.KS",
-      "name": "대웅제약",
-      "price": 114400.0,
-      "score": 105,
-      "buy_signal": false,
-      "result": null
-    },
-    {
-      "date": "2026-09-10",
-      "month": "2026-09",
-      "ticker": "005720.KS",
-      "name": "넥센",
-      "price": 5910.0,
-      "score": 103,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-09-10",
-      "month": "2026-09",
-      "ticker": "234080.KS",
-      "name": "JW생명과학",
-      "price": 11110.0,
-      "score": 103,
-      "buy_signal": false,
-      "result": null
-    },
-    {
       "date": "2026-09-11",
       "month": "2026-09",
       "ticker": "015760.KS",
@@ -3031,6 +2981,56 @@
       "name": "한국전력",
       "price": 25850.0,
       "score": 104,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-09",
+      "month": "2026-12",
+      "ticker": "316140.KS",
+      "name": "우리금융지주",
+      "price": 33250.0,
+      "score": 104,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-09",
+      "month": "2026-12",
+      "ticker": "069620.KS",
+      "name": "대웅제약",
+      "price": 97400.0,
+      "score": 102,
+      "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-12-09",
+      "month": "2026-12",
+      "ticker": "058860.KS",
+      "name": "KTis",
+      "price": 2730.0,
+      "score": 102,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-09",
+      "month": "2026-12",
+      "ticker": "138930.KS",
+      "name": "BNK금융지주",
+      "price": 13750.0,
+      "score": 101,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-09",
+      "month": "2026-12",
+      "ticker": "005430.KS",
+      "name": "한국공항",
+      "price": 96500.0,
+      "score": 100,
       "buy_signal": true,
       "result": null
     }
