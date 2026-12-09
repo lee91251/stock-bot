@@ -16,23 +16,6 @@
       "buyback_date": "20261130",
       "pre20": -17.7,
       "exit_rule": "buyback"
-    },
-    "317530": {
-      "name": "에피소드컴퍼니",
-      "qty": 416,
-      "buy_price": 3030.0,
-      "buy_date": "2026-12-09",
-      "buy_time": "08:51",
-      "buy_amount": 1260480.0,
-      "partial_sold": false,
-      "score": 0,
-      "swing_score": 0,
-      "sector": "자사주 매입",
-      "order_no": "0000001749",
-      "strategy": "buyback",
-      "buyback_date": "20261208",
-      "pre20": -10.3,
-      "exit_rule": "buyback"
     }
   },
   "history": [
@@ -1766,6 +1749,24 @@
       "profit": 400400,
       "ai_opinion": "",
       "journal": ""
+    },
+    {
+      "date": "2026-12-09",
+      "time": "09:16",
+      "side": "sell",
+      "code": "317530",
+      "name": "에피소드컴퍼니",
+      "qty": 416,
+      "price": 2660.0,
+      "amount": 1106560.0,
+      "reason": "자사주 스윙 손절 (-12.2%)",
+      "pct": -12.21,
+      "sector": "자사주 매입",
+      "strategy": "buyback",
+      "buy_price": 3030.0,
+      "profit": -153920,
+      "ai_opinion": "",
+      "journal": ""
     }
   ],
   "daily": {
@@ -2222,7 +2223,7 @@
     "2026-12-09": {
       "buy_count": 1,
       "buy_amount": 998400,
-      "trade_count": 3
+      "trade_count": 4
     }
   },
   "loss_cooldown": {
@@ -2231,7 +2232,8 @@
     "352820": "2026-10-11",
     "004490": "2026-10-18",
     "035900": "2026-10-30",
-    "170900": "2026-11-01"
+    "170900": "2026-11-01",
+    "317530": "2026-12-12"
   },
   "halted": false,
   "pending_cancel": {},
