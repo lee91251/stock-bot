@@ -20,10 +20,10 @@
     "317530": {
       "name": "에피소드컴퍼니",
       "qty": 416,
-      "buy_price": 2400,
+      "buy_price": 3030.0,
       "buy_date": "2026-12-09",
       "buy_time": "08:51",
-      "buy_amount": 998400,
+      "buy_amount": 1260480.0,
       "partial_sold": false,
       "score": 0,
       "swing_score": 0,
@@ -32,8 +32,7 @@
       "strategy": "buyback",
       "buyback_date": "20261208",
       "pre20": -10.3,
-      "exit_rule": "buyback",
-      "preopen_pending": true
+      "exit_rule": "buyback"
     }
   },
   "history": [
@@ -1724,8 +1723,8 @@
       "code": "317530",
       "name": "에피소드컴퍼니",
       "qty": 416,
-      "price": 2400,
-      "amount": 998400,
+      "price": 3030.0,
+      "amount": 1260480.0,
       "reason": "자사주 매입 공시 20261208 (장전 동시호가)",
       "sector": "자사주 매입",
       "strategy": "buyback",
@@ -2236,7 +2235,7 @@
   },
   "halted": false,
   "pending_cancel": {},
-  "last_risk_level": "안전",
+  "last_risk_level": "주의",
   "_algorithm_reset_date": "2026-06-16",
   "_algorithm_version": "2026-06-16 슬롯10·종목당100만·분산 (안 잃기)",
   "reconcile_seen": {
