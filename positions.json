@@ -1,39 +1,5 @@
 {
   "positions": {
-    "272110": {
-      "name": "케이엔제이",
-      "qty": 47,
-      "buy_price": 21050,
-      "buy_date": "2026-11-25",
-      "buy_time": "09:04",
-      "buy_amount": 989350,
-      "partial_sold": false,
-      "score": 0,
-      "swing_score": 0,
-      "sector": "자사주 매입",
-      "order_no": "0000004516",
-      "strategy": "buyback",
-      "buyback_date": "20261124",
-      "pre20": -18.1,
-      "exit_rule": "buyback"
-    },
-    "189300": {
-      "name": "인텔리안테크",
-      "qty": 22,
-      "buy_price": 44600,
-      "buy_date": "2026-11-25",
-      "buy_time": "09:04",
-      "buy_amount": 981200,
-      "partial_sold": false,
-      "score": 0,
-      "swing_score": 0,
-      "sector": "자사주 매입",
-      "order_no": "0000004519",
-      "strategy": "buyback",
-      "buyback_date": "20261124",
-      "pre20": -15.4,
-      "exit_rule": "buyback"
-    },
     "005870": {
       "name": "휴니드테크놀러지스",
       "qty": 247,
@@ -1765,6 +1731,42 @@
       "strategy": "buyback",
       "tag": "🏦 자사주 매입",
       "preopen": true
+    },
+    {
+      "date": "2026-12-09",
+      "time": "09:01",
+      "side": "sell",
+      "code": "272110",
+      "name": "케이엔제이",
+      "qty": 47,
+      "price": 22050.0,
+      "amount": 1036350.0,
+      "reason": "자사주 스윙 10거래일 보유 완료 (+4.8%)",
+      "pct": 4.75,
+      "sector": "자사주 매입",
+      "strategy": "buyback",
+      "buy_price": 21050,
+      "profit": 47000,
+      "ai_opinion": "",
+      "journal": ""
+    },
+    {
+      "date": "2026-12-09",
+      "time": "09:01",
+      "side": "sell",
+      "code": "189300",
+      "name": "인텔리안테크",
+      "qty": 22,
+      "price": 62800.0,
+      "amount": 1381600.0,
+      "reason": "자사주 스윙 10거래일 보유 완료 (+40.8%)",
+      "pct": 40.81,
+      "sector": "자사주 매입",
+      "strategy": "buyback",
+      "buy_price": 44600,
+      "profit": 400400,
+      "ai_opinion": "",
+      "journal": ""
     }
   ],
   "daily": {
@@ -2221,7 +2223,7 @@
     "2026-12-09": {
       "buy_count": 1,
       "buy_amount": 998400,
-      "trade_count": 1
+      "trade_count": 3
     }
   },
   "loss_cooldown": {
