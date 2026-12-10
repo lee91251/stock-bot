@@ -35,56 +35,6 @@
   },
   "recommendations": [
     {
-      "date": "2026-09-14",
-      "month": "2026-09",
-      "ticker": "067160.KQ",
-      "name": "SOOP",
-      "price": 37100.0,
-      "score": 111,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-09-14",
-      "month": "2026-09",
-      "ticker": "138930.KS",
-      "name": "BNK금융지주",
-      "price": 15930.0,
-      "score": 110,
-      "buy_signal": false,
-      "result": null
-    },
-    {
-      "date": "2026-09-14",
-      "month": "2026-09",
-      "ticker": "016880.KS",
-      "name": "웅진",
-      "price": 1893.0,
-      "score": 110,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-09-14",
-      "month": "2026-09",
-      "ticker": "015760.KS",
-      "name": "한국전력",
-      "price": 33100.0,
-      "score": 103,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-09-14",
-      "month": "2026-09",
-      "ticker": "067280.KQ",
-      "name": "멀티캠퍼스",
-      "price": 23450.0,
-      "score": 103,
-      "buy_signal": false,
-      "result": null
-    },
-    {
       "date": "2026-09-15",
       "month": "2026-09",
       "ticker": "067160.KQ",
@@ -3031,6 +2981,56 @@
       "name": "한국전력",
       "price": 26800.0,
       "score": 100,
+      "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-12-11",
+      "month": "2026-12",
+      "ticker": "041190.KQ",
+      "name": "우리기술투자",
+      "price": 4120.0,
+      "score": 106,
+      "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-12-11",
+      "month": "2026-12",
+      "ticker": "015760.KS",
+      "name": "한국전력",
+      "price": 27250.0,
+      "score": 102,
+      "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-12-11",
+      "month": "2026-12",
+      "ticker": "069620.KS",
+      "name": "대웅제약",
+      "price": 98400.0,
+      "score": 102,
+      "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-12-11",
+      "month": "2026-12",
+      "ticker": "067160.KQ",
+      "name": "SOOP",
+      "price": 36400.0,
+      "score": 102,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-11",
+      "month": "2026-12",
+      "ticker": "004650.KQ",
+      "name": "창해에탄올",
+      "price": 9490.0,
+      "score": 98,
       "buy_signal": false,
       "result": null
     }
