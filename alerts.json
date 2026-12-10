@@ -1,13 +1,5 @@
 [
   {
-    "time": "2026-12-09T08:52:29.875461+09:00",
-    "category": "briefing",
-    "level": "info",
-    "emoji": "🔔",
-    "title": "장 시작 전",
-    "detail": "코스피 +0.00% / VIX 21.8 / 공포탐욕 50(중립)"
-  },
-  {
     "time": "2026-12-09T09:03:24.885796+09:00",
     "category": "disclosure",
     "level": "info",
@@ -78,5 +70,13 @@
     "emoji": "🔔",
     "title": "장 시작 전",
     "detail": "코스피 +0.00% / VIX 20.7 / 공포탐욕 50(중립)"
+  },
+  {
+    "time": "2026-12-10T09:03:23.813022+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "📰",
+    "title": "DART 📰 SK이노베이션 🏠",
+    "detail": "풍문또는보도에대한해명(미확정)              "
   }
 ]
