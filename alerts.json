@@ -1,21 +1,5 @@
 [
   {
-    "time": "2026-12-09T11:07:11.674465+09:00",
-    "category": "risk",
-    "level": "info",
-    "emoji": "✅",
-    "title": "위험 등급 하락: 주의 → 안전",
-    "detail": "25/100 — 정상화 추세"
-  },
-  {
-    "time": "2026-12-09T11:21:58.945180+09:00",
-    "category": "risk",
-    "level": "danger",
-    "emoji": "🚨",
-    "title": "위험 등급 상승: 안전 → 주의",
-    "detail": "30/100 · 매수량 25% 축소 · 내일 미국 11월 CPI (D-1)"
-  },
-  {
     "time": "2026-12-09T14:33:02.413133+09:00",
     "category": "disclosure",
     "level": "info",
@@ -62,5 +46,13 @@
     "emoji": "📰",
     "title": "DART 📰 SK이노베이션 🏠",
     "detail": "임원ㆍ주요주주특정증권등소유상황보고서"
+  },
+  {
+    "time": "2026-12-10T13:36:29.403754+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "✅",
+    "title": "DART ✅ 클래시스",
+    "detail": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              "
   }
 ]
