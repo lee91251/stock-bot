@@ -16,6 +16,24 @@
       "buyback_date": "20261130",
       "pre20": -17.7,
       "exit_rule": "buyback"
+    },
+    "042700": {
+      "name": "한미반도체",
+      "qty": 6,
+      "buy_price": 158900,
+      "buy_date": "2026-12-14",
+      "buy_time": "08:51",
+      "buy_amount": 953400,
+      "partial_sold": false,
+      "score": 0,
+      "swing_score": 0,
+      "sector": "자사주 매입",
+      "order_no": "0000001688",
+      "strategy": "buyback",
+      "buyback_date": "20261211",
+      "pre20": -12.5,
+      "exit_rule": "buyback",
+      "preopen_pending": true
     }
   },
   "history": [
@@ -1767,6 +1785,21 @@
       "profit": -153920,
       "ai_opinion": "",
       "journal": ""
+    },
+    {
+      "date": "2026-12-14",
+      "time": "08:51",
+      "side": "buy",
+      "code": "042700",
+      "name": "한미반도체",
+      "qty": 6,
+      "price": 158900,
+      "amount": 953400,
+      "reason": "자사주 매입 공시 20261211 (장전 동시호가)",
+      "sector": "자사주 매입",
+      "strategy": "buyback",
+      "tag": "🏦 자사주 매입",
+      "preopen": true
     }
   ],
   "daily": {
@@ -2234,6 +2267,11 @@
       "buy_count": 0,
       "buy_amount": 0,
       "trade_count": 0
+    },
+    "2026-12-14": {
+      "buy_count": 1,
+      "buy_amount": 953400,
+      "trade_count": 1
     }
   },
   "loss_cooldown": {
