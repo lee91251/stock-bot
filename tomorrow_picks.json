@@ -1,33 +1,53 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-11T15:44:36.506559",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-14T15:46:18.555928",
   "source_phase": "close_summary",
-  "picks": [],
-  "sector_weights": {
-    "반도체": 5,
-    "IT": 5,
-    "통신": 1,
-    "AI": 1,
-    "금융": -1,
-    "은행": -1,
-    "보험": -1,
-    "에너지": -5,
-    "정유": -5,
-    "조선": 1,
-    "방산": 1,
-    "기계": 1,
-    "자동차": 1,
-    "유통": 1
-  },
-  "us_etf_changes": {
-    "SOXX": 3.89,
-    "XLK": 1.21,
-    "XLF": -0.66,
-    "XLE": -4.81,
-    "XLV": -0.1,
-    "XLI": 0.66,
-    "XLB": 0.22,
-    "XLY": 0.8
-  },
-  "sector_updated_at": "2026-12-14T06:01:03.648742"
+  "picks": [
+    {
+      "code": "462870",
+      "name": "시프트업",
+      "sector": "기타",
+      "score_bonus": 9,
+      "today_change": 8.53,
+      "today_vol_ratio": 213.0,
+      "today_score": 50,
+      "reasons": [
+        "오늘 +8.5% 마감",
+        "거래량 평균 +213%",
+        "스윙점수 50"
+      ],
+      "source": "close_summary"
+    },
+    {
+      "code": "003490",
+      "name": "대한항공",
+      "sector": "항공",
+      "score_bonus": 5,
+      "today_change": 5.11,
+      "today_vol_ratio": 243.0,
+      "today_score": 66,
+      "reasons": [
+        "오늘 +5.1% 마감",
+        "거래량 평균 +243%",
+        "스윙점수 66"
+      ],
+      "source": "close_summary"
+    },
+    {
+      "code": "067160",
+      "name": "SOOP",
+      "sector": "기타",
+      "score_bonus": 4,
+      "today_change": 3.99,
+      "today_vol_ratio": 329.0,
+      "today_score": 61,
+      "reasons": [
+        "오늘 +4.0% 마감",
+        "거래량 평균 +329%",
+        "스윙점수 61"
+      ],
+      "source": "close_summary"
+    }
+  ],
+  "sector_weights": {}
 }
