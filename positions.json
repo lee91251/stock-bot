@@ -20,10 +20,10 @@
     "042700": {
       "name": "한미반도체",
       "qty": 6,
-      "buy_price": 158900,
+      "buy_price": 162100.0,
       "buy_date": "2026-12-14",
       "buy_time": "08:51",
-      "buy_amount": 953400,
+      "buy_amount": 972600.0,
       "partial_sold": false,
       "score": 0,
       "swing_score": 0,
@@ -32,8 +32,7 @@
       "strategy": "buyback",
       "buyback_date": "20261211",
       "pre20": -12.5,
-      "exit_rule": "buyback",
-      "preopen_pending": true
+      "exit_rule": "buyback"
     }
   },
   "history": [
@@ -1793,8 +1792,8 @@
       "code": "042700",
       "name": "한미반도체",
       "qty": 6,
-      "price": 158900,
-      "amount": 953400,
+      "price": 162100.0,
+      "amount": 972600.0,
       "reason": "자사주 매입 공시 20261211 (장전 동시호가)",
       "sector": "자사주 매입",
       "strategy": "buyback",
