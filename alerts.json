@@ -1,21 +1,5 @@
 [
   {
-    "time": "2026-12-14T14:18:09.355930+09:00",
-    "category": "disclosure",
-    "level": "warning",
-    "emoji": "⚠️",
-    "title": "DART ⚠️ 엘앤에프",
-    "detail": "유상증자또는주식관련사채등의발행결과(자율공시)              "
-  },
-  {
-    "time": "2026-12-14T14:18:09.356301+09:00",
-    "category": "disclosure",
-    "level": "warning",
-    "emoji": "⚠️",
-    "title": "DART ⚠️ 엘앤에프",
-    "detail": "유상증자또는주식관련사채등의발행결과(자율공시)              "
-  },
-  {
     "time": "2026-12-15T06:01:07.686069+09:00",
     "category": "briefing",
     "level": "info",
@@ -118,5 +102,13 @@
     "emoji": "📰",
     "title": "DART 📰 롯데에너지머티리얼즈 🏠",
     "detail": "주주명부폐쇄기간또는기준일설정              "
+  },
+  {
+    "time": "2026-12-15T14:51:26.972361+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "📰",
+    "title": "DART 📰 삼성전자 🏠",
+    "detail": "임원ㆍ주요주주특정증권등소유상황보고서"
   }
 ]
