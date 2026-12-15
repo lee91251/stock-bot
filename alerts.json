@@ -86,5 +86,21 @@
     "emoji": "✅",
     "title": "DART ✅ 농심",
     "detail": "기타경영사항(자율공시)              (배당기준일 변경 안내)"
+  },
+  {
+    "time": "2026-12-15T11:10:29.650908+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "✅",
+    "title": "DART ✅ 한화시스템",
+    "detail": "단일판매ㆍ공급계약체결              "
+  },
+  {
+    "time": "2026-12-15T11:10:29.651360+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "✅",
+    "title": "DART ✅ 기아",
+    "detail": "기타경영사항(자율공시)              (배당기준일 변경 안내)"
   }
 ]
