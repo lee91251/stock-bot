@@ -1,22 +1,5 @@
 {
   "positions": {
-    "005870": {
-      "name": "휴니드테크놀러지스",
-      "qty": 247,
-      "buy_price": 3980.728,
-      "buy_date": "2026-12-01",
-      "buy_time": "08:51",
-      "buy_amount": 983239.816,
-      "partial_sold": false,
-      "score": 0,
-      "swing_score": 0,
-      "sector": "자사주 매입",
-      "order_no": "0000002072",
-      "strategy": "buyback",
-      "buyback_date": "20261130",
-      "pre20": -17.7,
-      "exit_rule": "buyback"
-    },
     "042700": {
       "name": "한미반도체",
       "qty": 6,
@@ -1799,6 +1782,24 @@
       "strategy": "buyback",
       "tag": "🏦 자사주 매입",
       "preopen": true
+    },
+    {
+      "date": "2026-12-15",
+      "time": "09:01",
+      "side": "sell",
+      "code": "005870",
+      "name": "휴니드테크놀러지스",
+      "qty": 247,
+      "price": 3960.0,
+      "amount": 978120.0,
+      "reason": "자사주 스윙 10거래일 보유 완료 (-0.5%)",
+      "pct": -0.52,
+      "sector": "자사주 매입",
+      "strategy": "buyback",
+      "buy_price": 3980.728,
+      "profit": -5120,
+      "ai_opinion": "",
+      "journal": ""
     }
   ],
   "daily": {
@@ -2270,6 +2271,11 @@
     "2026-12-14": {
       "buy_count": 1,
       "buy_amount": 953400,
+      "trade_count": 1
+    },
+    "2026-12-15": {
+      "buy_count": 0,
+      "buy_amount": 0,
       "trade_count": 1
     }
   },
