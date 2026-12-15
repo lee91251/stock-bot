@@ -1475,7 +1475,19 @@
       "auto_pnl": 19090,
       "total": 19032830,
       "total_pnl": -3770713
+    },
+    {
+      "date": "2026-12-16",
+      "value_total": 16856400,
+      "value_cost": 20847703,
+      "value_pnl": -3991303,
+      "value_pct": -19.15,
+      "auto_total": 977400,
+      "auto_cost": 972600,
+      "auto_pnl": 4800,
+      "total": 17833800,
+      "total_pnl": -3986503
     }
   ],
-  "updated": "2026-12-15 08:07:52"
+  "updated": "2026-12-16 08:09:36"
 }
