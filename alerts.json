@@ -62,5 +62,29 @@
     "emoji": "📰",
     "title": "DART 📰 한미반도체 🏠",
     "detail": "주주명부폐쇄기간또는기준일설정              "
+  },
+  {
+    "time": "2026-12-15T11:03:23.388664+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "✅",
+    "title": "DART ✅ LG유플러스",
+    "detail": "기타경영사항(자율공시)              (배당기준일 안내)"
+  },
+  {
+    "time": "2026-12-15T11:03:23.389065+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "✅",
+    "title": "DART ✅ 아모레퍼시픽",
+    "detail": "기타경영사항(자율공시)              (배당기준일 안내)"
+  },
+  {
+    "time": "2026-12-15T11:03:23.389461+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "✅",
+    "title": "DART ✅ 농심",
+    "detail": "기타경영사항(자율공시)              (배당기준일 변경 안내)"
   }
 ]
