@@ -1,13 +1,5 @@
 [
   {
-    "time": "2026-12-15T13:33:05.040849+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 GS건설 🏠",
-    "detail": "주주명부폐쇄기간또는기준일설정              "
-  },
-  {
     "time": "2026-12-15T13:48:25.397351+09:00",
     "category": "disclosure",
     "level": "info",
@@ -118,5 +110,13 @@
     "emoji": "📰",
     "title": "DART 📰 케이씨씨 🏠",
     "detail": "기타경영사항(자율공시)              "
+  },
+  {
+    "time": "2026-12-16T13:36:49.698918+09:00",
+    "category": "risk",
+    "level": "danger",
+    "emoji": "🚨",
+    "title": "위험 등급 상승: 주의 → 경계",
+    "detail": "50/100 · 매수량 50% 축소 · 공포탐욕 35 공포 · 내일 FOMC 12월 회의 결과 (D-1)"
   }
 ]
