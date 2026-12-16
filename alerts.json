@@ -1,13 +1,5 @@
 [
   {
-    "time": "2026-12-15T14:51:26.972361+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 삼성전자 🏠",
-    "detail": "임원ㆍ주요주주특정증권등소유상황보고서"
-  },
-  {
     "time": "2026-12-15T15:18:13.972738+09:00",
     "category": "disclosure",
     "level": "info",
@@ -158,5 +150,13 @@
     "emoji": "✅",
     "title": "DART ✅ 현대제철",
     "detail": "기타경영사항(자율공시)              (배당기준일 변경 안내)"
+  },
+  {
+    "time": "2026-12-16T15:18:04.343119+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "📰",
+    "title": "DART 📰 한화솔루션 🏠",
+    "detail": "주주명부폐쇄기간또는기준일설정              "
   }
 ]
