@@ -102,5 +102,21 @@
     "emoji": "✅",
     "title": "위험 등급 하락: 경계 → 주의",
     "detail": "35/100 — 정상화 추세"
+  },
+  {
+    "time": "2026-12-16T13:10:35.610759+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "📰",
+    "title": "DART 📰 케이씨씨 🏠",
+    "detail": "주주명부폐쇄기간또는기준일설정              "
+  },
+  {
+    "time": "2026-12-16T13:10:35.611202+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "📰",
+    "title": "DART 📰 케이씨씨 🏠",
+    "detail": "기타경영사항(자율공시)              "
   }
 ]
