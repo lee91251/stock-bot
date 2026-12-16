@@ -142,5 +142,21 @@
     "emoji": "📰",
     "title": "DART 📰 LG화학 🏠",
     "detail": "주주명부폐쇄기간또는기준일설정              "
+  },
+  {
+    "time": "2026-12-16T14:47:59.601018+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "✅",
+    "title": "DART ✅ 한화",
+    "detail": "기타경영사항(자율공시)              (배당기준일 변경 안내)"
+  },
+  {
+    "time": "2026-12-16T14:47:59.601340+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "✅",
+    "title": "DART ✅ 현대제철",
+    "detail": "기타경영사항(자율공시)              (배당기준일 변경 안내)"
   }
 ]
