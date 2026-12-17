@@ -1,13 +1,5 @@
 [
   {
-    "time": "2026-12-16T15:18:04.343119+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 한화솔루션 🏠",
-    "detail": "주주명부폐쇄기간또는기준일설정              "
-  },
-  {
     "time": "2026-12-17T06:01:07.122704+09:00",
     "category": "briefing",
     "level": "info",
@@ -62,5 +54,13 @@
     "emoji": "✅",
     "title": "DART ✅ BNK금융지주",
     "detail": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)              "
+  },
+  {
+    "time": "2026-12-17T15:18:05.844653+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "✅",
+    "title": "DART ✅ BNK금융지주",
+    "detail": "현금ㆍ현물배당결정(자회사의 주요경영사항)              "
   }
 ]
