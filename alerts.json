@@ -1,13 +1,5 @@
 [
   {
-    "time": "2026-12-16T14:25:57.879506+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 LG화학 🏠",
-    "detail": "주주명부폐쇄기간또는기준일설정              "
-  },
-  {
     "time": "2026-12-16T14:47:59.601018+09:00",
     "category": "disclosure",
     "level": "info",
@@ -70,5 +62,13 @@
     "emoji": "✅",
     "title": "DART ✅ 한국항공우주",
     "detail": "[기재정정]단일판매ㆍ공급계약체결              "
+  },
+  {
+    "time": "2026-12-17T14:33:14.414849+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "📰",
+    "title": "DART 📰 케이씨씨 🏠",
+    "detail": "동일인등출자계열회사와의상품ㆍ용역거래"
   }
 ]
