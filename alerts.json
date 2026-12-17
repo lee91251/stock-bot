@@ -1,21 +1,5 @@
 [
   {
-    "time": "2026-12-16T14:47:59.601018+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ 한화",
-    "detail": "기타경영사항(자율공시)              (배당기준일 변경 안내)"
-  },
-  {
-    "time": "2026-12-16T14:47:59.601340+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ 현대제철",
-    "detail": "기타경영사항(자율공시)              (배당기준일 변경 안내)"
-  },
-  {
     "time": "2026-12-16T15:18:04.343119+09:00",
     "category": "disclosure",
     "level": "info",
@@ -70,5 +54,13 @@
     "emoji": "📰",
     "title": "DART 📰 케이씨씨 🏠",
     "detail": "동일인등출자계열회사와의상품ㆍ용역거래"
+  },
+  {
+    "time": "2026-12-17T15:03:47.466672+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "✅",
+    "title": "DART ✅ BNK금융지주",
+    "detail": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)              "
   }
 ]
