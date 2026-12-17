@@ -35,56 +35,6 @@
   },
   "recommendations": [
     {
-      "date": "2026-09-21",
-      "month": "2026-09",
-      "ticker": "034230.KS",
-      "name": "파라다이스",
-      "price": 9600.0,
-      "score": 110,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-09-21",
-      "month": "2026-09",
-      "ticker": "058860.KS",
-      "name": "KTis",
-      "price": 2515.0,
-      "score": 110,
-      "buy_signal": false,
-      "result": null
-    },
-    {
-      "date": "2026-09-21",
-      "month": "2026-09",
-      "ticker": "009970.KS",
-      "name": "영원무역홀딩스",
-      "price": 166200.0,
-      "score": 109,
-      "buy_signal": false,
-      "result": null
-    },
-    {
-      "date": "2026-09-21",
-      "month": "2026-09",
-      "ticker": "071050.KS",
-      "name": "한국금융지주",
-      "price": 182700.0,
-      "score": 108,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-09-21",
-      "month": "2026-09",
-      "ticker": "067160.KQ",
-      "name": "SOOP",
-      "price": 36800.0,
-      "score": 108,
-      "buy_signal": false,
-      "result": null
-    },
-    {
       "date": "2026-09-22",
       "month": "2026-09",
       "ticker": "058860.KS",
@@ -3032,6 +2982,56 @@
       "price": 43100.0,
       "score": 99,
       "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-12-18",
+      "month": "2026-12",
+      "ticker": "015760.KS",
+      "name": "한국전력",
+      "price": 27500.0,
+      "score": 108,
+      "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-12-18",
+      "month": "2026-12",
+      "ticker": "069260.KS",
+      "name": "TKG휴켐스",
+      "price": 10460.0,
+      "score": 108,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-18",
+      "month": "2026-12",
+      "ticker": "316140.KS",
+      "name": "우리금융지주",
+      "price": 28850.0,
+      "score": 105,
+      "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-12-18",
+      "month": "2026-12",
+      "ticker": "175330.KS",
+      "name": "JB금융지주",
+      "price": 22700.0,
+      "score": 105,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-18",
+      "month": "2026-12",
+      "ticker": "111770.KS",
+      "name": "영원무역",
+      "price": 63800.0,
+      "score": 105,
+      "buy_signal": true,
       "result": null
     }
   ]
