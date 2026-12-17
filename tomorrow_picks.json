@@ -1,45 +1,38 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-16T15:44:23.668448",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-17T15:44:03.527954",
   "source_phase": "close_summary",
   "picks": [
     {
-      "code": "000370",
-      "name": "한화손해보험",
+      "code": "088350",
+      "name": "한화생명",
       "sector": "기타",
-      "score_bonus": 4,
-      "today_change": 3.82,
-      "today_vol_ratio": 208.0,
-      "today_score": 50,
+      "score_bonus": 5,
+      "today_change": 5.02,
+      "today_vol_ratio": 282.0,
+      "today_score": 62,
       "reasons": [
-        "오늘 +3.8% 마감",
-        "거래량 평균 +208%",
-        "스윙점수 50"
+        "오늘 +5.0% 마감",
+        "거래량 평균 +282%",
+        "스윙점수 62"
+      ],
+      "source": "close_summary"
+    },
+    {
+      "code": "016610",
+      "name": "DB증권",
+      "sector": "기타",
+      "score_bonus": 3,
+      "today_change": 3.1,
+      "today_vol_ratio": 324.0,
+      "today_score": 70,
+      "reasons": [
+        "오늘 +3.1% 마감",
+        "거래량 평균 +324%",
+        "스윙점수 70"
       ],
       "source": "close_summary"
     }
   ],
-  "sector_weights": {
-    "반도체": 5,
-    "IT": 5,
-    "통신": 5,
-    "AI": 5,
-    "금융": 1,
-    "은행": 1,
-    "보험": 1,
-    "조선": 1,
-    "방산": 1,
-    "기계": 1
-  },
-  "us_etf_changes": {
-    "SOXX": 6.57,
-    "XLK": 2.98,
-    "XLF": 0.64,
-    "XLE": 0.4,
-    "XLV": 0.26,
-    "XLI": 0.58,
-    "XLB": -0.13,
-    "XLY": -0.29
-  },
-  "sector_updated_at": "2026-12-17T06:01:08.156011"
+  "sector_weights": {}
 }
