@@ -16,6 +16,42 @@
       "buyback_date": "20261211",
       "pre20": -12.5,
       "exit_rule": "buyback"
+    },
+    "009240": {
+      "name": "한샘",
+      "qty": 35,
+      "buy_price": 28550,
+      "buy_date": "2026-12-18",
+      "buy_time": "08:51",
+      "buy_amount": 999250,
+      "partial_sold": false,
+      "score": 0,
+      "swing_score": 0,
+      "sector": "자사주 매입",
+      "order_no": "0000001747",
+      "strategy": "buyback",
+      "buyback_date": "20261217",
+      "pre20": -13.6,
+      "exit_rule": "buyback",
+      "preopen_pending": true
+    },
+    "089030": {
+      "name": "테크윙",
+      "qty": 30,
+      "buy_price": 33000,
+      "buy_date": "2026-12-18",
+      "buy_time": "08:51",
+      "buy_amount": 990000,
+      "partial_sold": false,
+      "score": 0,
+      "swing_score": 0,
+      "sector": "자사주 매입",
+      "order_no": "0000001748",
+      "strategy": "buyback",
+      "buyback_date": "20261217",
+      "pre20": -12.7,
+      "exit_rule": "buyback",
+      "preopen_pending": true
     }
   },
   "history": [
@@ -1800,6 +1836,36 @@
       "profit": -5120,
       "ai_opinion": "",
       "journal": ""
+    },
+    {
+      "date": "2026-12-18",
+      "time": "08:51",
+      "side": "buy",
+      "code": "009240",
+      "name": "한샘",
+      "qty": 35,
+      "price": 28550,
+      "amount": 999250,
+      "reason": "자사주 매입 공시 20261217 (장전 동시호가)",
+      "sector": "자사주 매입",
+      "strategy": "buyback",
+      "tag": "🏦 자사주 매입",
+      "preopen": true
+    },
+    {
+      "date": "2026-12-18",
+      "time": "08:51",
+      "side": "buy",
+      "code": "089030",
+      "name": "테크윙",
+      "qty": 30,
+      "price": 33000,
+      "amount": 990000,
+      "reason": "자사주 매입 공시 20261217 (장전 동시호가)",
+      "sector": "자사주 매입",
+      "strategy": "buyback",
+      "tag": "🏦 자사주 매입",
+      "preopen": true
     }
   ],
   "daily": {
@@ -2287,6 +2353,11 @@
       "buy_count": 0,
       "buy_amount": 0,
       "trade_count": 0
+    },
+    "2026-12-18": {
+      "buy_count": 2,
+      "buy_amount": 1989250,
+      "trade_count": 2
     }
   },
   "loss_cooldown": {
