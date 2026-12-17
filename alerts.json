@@ -1,77 +1,5 @@
 [
   {
-    "time": "2026-12-16T09:17:51.141836+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ LIG디펜스앤에어로스페이스",
-    "detail": "단일판매ㆍ공급계약체결              "
-  },
-  {
-    "time": "2026-12-16T09:51:48.478001+09:00",
-    "category": "risk",
-    "level": "info",
-    "emoji": "✅",
-    "title": "위험 등급 하락: 위험 → 경계",
-    "detail": "60/100 — 정상화 추세"
-  },
-  {
-    "time": "2026-12-16T10:03:18.025199+09:00",
-    "category": "disclosure",
-    "level": "warning",
-    "emoji": "⚠️",
-    "title": "DART ⚠️ 엘앤에프",
-    "detail": "유상증자또는주식관련사채등의발행결과(자율공시)              "
-  },
-  {
-    "time": "2026-12-16T11:11:36.148073+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ 하나금융지주",
-    "detail": "기타경영사항(자율공시)              (배당기준일 안내)"
-  },
-  {
-    "time": "2026-12-16T11:33:11.086867+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ HD한국조선해양 🏠",
-    "detail": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              "
-  },
-  {
-    "time": "2026-12-16T13:04:10.843505+09:00",
-    "category": "risk",
-    "level": "info",
-    "emoji": "✅",
-    "title": "위험 등급 하락: 경계 → 주의",
-    "detail": "35/100 — 정상화 추세"
-  },
-  {
-    "time": "2026-12-16T13:10:35.610759+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 케이씨씨 🏠",
-    "detail": "주주명부폐쇄기간또는기준일설정              "
-  },
-  {
-    "time": "2026-12-16T13:10:35.611202+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 케이씨씨 🏠",
-    "detail": "기타경영사항(자율공시)              "
-  },
-  {
-    "time": "2026-12-16T13:36:49.698918+09:00",
-    "category": "risk",
-    "level": "danger",
-    "emoji": "🚨",
-    "title": "위험 등급 상승: 주의 → 경계",
-    "detail": "50/100 · 매수량 50% 축소 · 공포탐욕 35 공포 · 내일 FOMC 12월 회의 결과 (D-1)"
-  },
-  {
     "time": "2026-12-16T14:04:05.886270+09:00",
     "category": "risk",
     "level": "info",
@@ -149,6 +77,14 @@
     "level": "info",
     "emoji": "✅",
     "title": "DART ✅ LIG디펜스앤에어로스페이스",
+    "detail": "단일판매ㆍ공급계약체결              "
+  },
+  {
+    "time": "2026-12-17T13:48:06.565961+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "✅",
+    "title": "DART ✅ GS건설 🏠",
     "detail": "단일판매ㆍ공급계약체결              "
   }
 ]
