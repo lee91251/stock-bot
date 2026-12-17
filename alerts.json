@@ -1,29 +1,5 @@
 [
   {
-    "time": "2026-12-16T14:04:05.886270+09:00",
-    "category": "risk",
-    "level": "info",
-    "emoji": "✅",
-    "title": "위험 등급 하락: 경계 → 주의",
-    "detail": "35/100 — 정상화 추세"
-  },
-  {
-    "time": "2026-12-16T14:10:09.445680+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ 풍산",
-    "detail": "기타경영사항(자율공시)              (배당기준일 변경 안내)"
-  },
-  {
-    "time": "2026-12-16T14:17:56.058727+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 GS건설 🏠",
-    "detail": "공정거래자율준수프로그램운영현황(안내공시)              "
-  },
-  {
     "time": "2026-12-16T14:25:57.879506+09:00",
     "category": "disclosure",
     "level": "info",
@@ -86,5 +62,13 @@
     "emoji": "✅",
     "title": "DART ✅ GS건설 🏠",
     "detail": "단일판매ㆍ공급계약체결              "
+  },
+  {
+    "time": "2026-12-17T14:21:01.209016+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "✅",
+    "title": "DART ✅ 한국항공우주",
+    "detail": "[기재정정]단일판매ㆍ공급계약체결              "
   }
 ]
