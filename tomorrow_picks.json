@@ -1,70 +1,53 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-17T15:44:03.527954",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-18T15:46:11.904326",
   "source_phase": "close_summary",
   "picks": [
     {
-      "code": "088350",
-      "name": "한화생명",
+      "code": "090850",
+      "name": "현대이지웰",
       "sector": "기타",
-      "score_bonus": 5,
-      "today_change": 5.02,
-      "today_vol_ratio": 282.0,
-      "today_score": 62,
+      "score_bonus": 8,
+      "today_change": 8.1,
+      "today_vol_ratio": 416.0,
+      "today_score": 65,
       "reasons": [
-        "오늘 +5.0% 마감",
-        "거래량 평균 +282%",
-        "스윙점수 62"
+        "오늘 +8.1% 마감",
+        "거래량 평균 +416%",
+        "스윙점수 65"
       ],
       "source": "close_summary"
     },
     {
-      "code": "016610",
-      "name": "DB증권",
+      "code": "017960",
+      "name": "한국카본",
       "sector": "기타",
-      "score_bonus": 3,
-      "today_change": 3.1,
-      "today_vol_ratio": 324.0,
-      "today_score": 70,
+      "score_bonus": 7,
+      "today_change": 7.39,
+      "today_vol_ratio": 345.0,
+      "today_score": 66,
       "reasons": [
-        "오늘 +3.1% 마감",
-        "거래량 평균 +324%",
-        "스윙점수 70"
+        "오늘 +7.4% 마감",
+        "거래량 평균 +345%",
+        "스윙점수 66"
+      ],
+      "source": "close_summary"
+    },
+    {
+      "code": "192080",
+      "name": "더블유게임즈",
+      "sector": "기타",
+      "score_bonus": 5,
+      "today_change": 4.83,
+      "today_vol_ratio": 311.0,
+      "today_score": 57,
+      "reasons": [
+        "오늘 +4.8% 마감",
+        "거래량 평균 +311%",
+        "스윙점수 57"
       ],
       "source": "close_summary"
     }
   ],
-  "sector_weights": {
-    "반도체": 5,
-    "IT": 5,
-    "통신": 5,
-    "AI": 5,
-    "금융": 3,
-    "은행": 3,
-    "보험": 3,
-    "에너지": 3,
-    "정유": 3,
-    "바이오": 1,
-    "제약": 1,
-    "헬스": 1,
-    "조선": 3,
-    "방산": 3,
-    "기계": 3,
-    "화학": 1,
-    "소재": 1,
-    "철강": 1,
-    "자동차": 3,
-    "유통": 3
-  },
-  "us_etf_changes": {
-    "SOXX": 8.73,
-    "XLK": 5.42,
-    "XLF": 1.84,
-    "XLE": 2.49,
-    "XLV": 0.67,
-    "XLI": 2.09,
-    "XLB": 1.01,
-    "XLY": 1.63
-  },
-  "sector_updated_at": "2026-12-18T06:01:09.233261"
+  "sector_weights": {}
 }
