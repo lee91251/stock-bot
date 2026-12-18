@@ -1,13 +1,5 @@
 [
   {
-    "time": "2026-12-17T09:12:00.397701+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ LIG디펜스앤에어로스페이스",
-    "detail": "단일판매ㆍ공급계약체결              "
-  },
-  {
     "time": "2026-12-17T13:48:06.565961+09:00",
     "category": "disclosure",
     "level": "info",
@@ -86,5 +78,13 @@
     "emoji": "✅",
     "title": "위험 등급 하락: 주의 → 안전",
     "detail": "15/100 — 정상화 추세"
+  },
+  {
+    "time": "2026-12-18T09:43:35.224597+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "✅",
+    "title": "DART ✅ 삼성물산",
+    "detail": "단일판매ㆍ공급계약체결              "
   }
 ]
