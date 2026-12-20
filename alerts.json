@@ -1,98 +1,10 @@
 [
   {
-    "time": "2026-12-17T14:21:01.209016+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ 한국항공우주",
-    "detail": "[기재정정]단일판매ㆍ공급계약체결              "
-  },
-  {
-    "time": "2026-12-17T14:33:14.414849+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 케이씨씨 🏠",
-    "detail": "동일인등출자계열회사와의상품ㆍ용역거래"
-  },
-  {
-    "time": "2026-12-17T15:03:47.466672+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ BNK금융지주",
-    "detail": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)              "
-  },
-  {
-    "time": "2026-12-17T15:18:05.844653+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ BNK금융지주",
-    "detail": "현금ㆍ현물배당결정(자회사의 주요경영사항)              "
-  },
-  {
-    "time": "2026-12-17T15:21:15.918491+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ 키움증권",
-    "detail": "현금ㆍ현물배당결정              "
-  },
-  {
-    "time": "2026-12-18T06:01:06.977384+09:00",
+    "time": "2026-12-21T06:01:09.476408+09:00",
     "category": "briefing",
     "level": "info",
     "emoji": "🌙",
     "title": "미국 마감",
-    "detail": "S&P +3.19% / 나스닥 +4.14% / VIX 20.30 / 환율 1,339원 · ✅ 미국 강세 — 오늘 코스피 상승 출발 예상. 관심 종목 체크."
-  },
-  {
-    "time": "2026-12-18T08:53:00.164293+09:00",
-    "category": "briefing",
-    "level": "info",
-    "emoji": "🔔",
-    "title": "장 시작 전",
-    "detail": "코스피 +0.00% / VIX 20.4 / 공포탐욕 60(탐욕)"
-  },
-  {
-    "time": "2026-12-18T09:03:32.268898+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 한샘 🏠",
-    "detail": "주요사항보고서(자기주식취득신탁계약체결결정)"
-  },
-  {
-    "time": "2026-12-18T09:08:59.342146+09:00",
-    "category": "risk",
-    "level": "info",
-    "emoji": "✅",
-    "title": "위험 등급 하락: 주의 → 안전",
-    "detail": "15/100 — 정상화 추세"
-  },
-  {
-    "time": "2026-12-18T09:43:35.224597+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ 삼성물산",
-    "detail": "단일판매ㆍ공급계약체결              "
-  },
-  {
-    "time": "2026-12-18T13:48:21.838545+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 케이씨씨 🏠",
-    "detail": "주식등의대량보유상황보고서(일반)"
-  },
-  {
-    "time": "2026-12-18T13:48:21.839026+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ HD한국조선해양 🏠",
-    "detail": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              "
+    "detail": "S&P +1.46% / 나스닥 +1.92% / VIX 17.39 / 환율 1,344원 · 📊 미국 혼조 — 코스피 횡보 가능성. 개별 종목 대응 집중."
   }
 ]
