@@ -35,56 +35,6 @@
   },
   "recommendations": [
     {
-      "date": "2026-09-22",
-      "month": "2026-09",
-      "ticker": "058860.KS",
-      "name": "KTis",
-      "price": 2465.0,
-      "score": 125,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-09-22",
-      "month": "2026-09",
-      "ticker": "034230.KS",
-      "name": "파라다이스",
-      "price": 9540.0,
-      "score": 110,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-09-22",
-      "month": "2026-09",
-      "ticker": "033920.KS",
-      "name": "무학",
-      "price": 7460.0,
-      "score": 110,
-      "buy_signal": false,
-      "result": null
-    },
-    {
-      "date": "2026-09-22",
-      "month": "2026-09",
-      "ticker": "071050.KS",
-      "name": "한국금융지주",
-      "price": 184400.0,
-      "score": 108,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-09-22",
-      "month": "2026-09",
-      "ticker": "058850.KS",
-      "name": "KTcs",
-      "price": 2115.0,
-      "score": 108,
-      "buy_signal": false,
-      "result": null
-    },
-    {
       "date": "2026-09-23",
       "month": "2026-09",
       "ticker": "013520.KS",
@@ -3031,6 +2981,56 @@
       "name": "영원무역",
       "price": 63800.0,
       "score": 105,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-21",
+      "month": "2026-12",
+      "ticker": "316140.KS",
+      "name": "우리금융지주",
+      "price": 28950.0,
+      "score": 115,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-21",
+      "month": "2026-12",
+      "ticker": "035150.KS",
+      "name": "백산",
+      "price": 8570.0,
+      "score": 108,
+      "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-12-21",
+      "month": "2026-12",
+      "ticker": "090850.KQ",
+      "name": "현대이지웰",
+      "price": 4250.0,
+      "score": 106,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-21",
+      "month": "2026-12",
+      "ticker": "215200.KQ",
+      "name": "메가스터디교육",
+      "price": 39550.0,
+      "score": 104,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-21",
+      "month": "2026-12",
+      "ticker": "298000.KS",
+      "name": "효성화학",
+      "price": 31650.0,
+      "score": 104,
       "buy_signal": true,
       "result": null
     }
