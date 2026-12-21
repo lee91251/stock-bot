@@ -1,81 +1,38 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-18T15:46:11.904326",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-21T15:46:20.987841",
   "source_phase": "close_summary",
   "picks": [
     {
-      "code": "090850",
-      "name": "현대이지웰",
-      "sector": "기타",
-      "score_bonus": 8,
-      "today_change": 8.1,
-      "today_vol_ratio": 416.0,
-      "today_score": 65,
+      "code": "005380",
+      "name": "현대차",
+      "sector": "자동차",
+      "score_bonus": 10,
+      "today_change": 15.23,
+      "today_vol_ratio": 380.0,
+      "today_score": 52,
       "reasons": [
-        "오늘 +8.1% 마감",
-        "거래량 평균 +416%",
-        "스윙점수 65"
+        "오늘 +15.2% 마감",
+        "거래량 평균 +380%",
+        "스윙점수 52"
       ],
       "source": "close_summary"
     },
     {
-      "code": "017960",
-      "name": "한국카본",
+      "code": "003650",
+      "name": "미창석유",
       "sector": "기타",
-      "score_bonus": 7,
-      "today_change": 7.39,
-      "today_vol_ratio": 345.0,
-      "today_score": 66,
+      "score_bonus": 6,
+      "today_change": 5.53,
+      "today_vol_ratio": 661.0,
+      "today_score": 62,
       "reasons": [
-        "오늘 +7.4% 마감",
-        "거래량 평균 +345%",
-        "스윙점수 66"
-      ],
-      "source": "close_summary"
-    },
-    {
-      "code": "192080",
-      "name": "더블유게임즈",
-      "sector": "기타",
-      "score_bonus": 5,
-      "today_change": 4.83,
-      "today_vol_ratio": 311.0,
-      "today_score": 57,
-      "reasons": [
-        "오늘 +4.8% 마감",
-        "거래량 평균 +311%",
-        "스윙점수 57"
+        "오늘 +5.5% 마감",
+        "거래량 평균 +661%",
+        "스윙점수 62"
       ],
       "source": "close_summary"
     }
   ],
-  "sector_weights": {
-    "IT": 3,
-    "통신": 3,
-    "AI": 3,
-    "금융": 1,
-    "은행": 1,
-    "보험": 1,
-    "에너지": 3,
-    "정유": 3,
-    "조선": 1,
-    "방산": 1,
-    "기계": 1,
-    "화학": 1,
-    "소재": 1,
-    "철강": 1,
-    "자동차": 3,
-    "유통": 3
-  },
-  "us_etf_changes": {
-    "SOXX": -0.03,
-    "XLK": 1.69,
-    "XLF": 1.22,
-    "XLE": 2.32,
-    "XLV": 0.13,
-    "XLI": 1.43,
-    "XLB": 1.01,
-    "XLY": 2.0
-  },
-  "sector_updated_at": "2026-12-21T06:01:11.185540"
+  "sector_weights": {}
 }
