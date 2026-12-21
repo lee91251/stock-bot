@@ -14,5 +14,13 @@
     "emoji": "🔔",
     "title": "장 시작 전",
     "detail": "코스피 +0.00% / VIX 17.4 / 공포탐욕 55(중립)"
+  },
+  {
+    "time": "2026-12-21T13:10:13.445632+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "📰",
+    "title": "DART 📰 GS건설 🏠",
+    "detail": "투자판단관련주요경영사항              "
   }
 ]
