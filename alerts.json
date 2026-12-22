@@ -1,61 +1,5 @@
 [
   {
-    "time": "2026-12-21T13:10:13.445632+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 GS건설 🏠",
-    "detail": "투자판단관련주요경영사항              "
-  },
-  {
-    "time": "2026-12-21T13:55:32.424398+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 테크윙 🏠",
-    "detail": "임원ㆍ주요주주특정증권등소유상황보고서"
-  },
-  {
-    "time": "2026-12-21T13:55:32.425030+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ 현대글로비스",
-    "detail": "기타경영사항(자율공시)              (배당기준일 변경 안내)"
-  },
-  {
-    "time": "2026-12-21T14:03:15.488177+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 테크윙 🏠",
-    "detail": "주식등의대량보유상황보고서(일반)"
-  },
-  {
-    "time": "2026-12-21T14:18:18.052926+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ HD한국조선해양 🏠",
-    "detail": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              "
-  },
-  {
-    "time": "2026-12-21T14:18:18.053531+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ 한화에어로스페이스",
-    "detail": "단일판매ㆍ공급계약체결              "
-  },
-  {
-    "time": "2026-12-22T06:01:17.262049+09:00",
-    "category": "briefing",
-    "level": "info",
-    "emoji": "🌙",
-    "title": "미국 마감",
-    "detail": "S&P +0.68% / 나스닥 +0.55% / VIX 16.97 / 환율 1,333원 · 📊 미국 혼조 — 코스피 횡보 가능성. 개별 종목 대응 집중."
-  },
-  {
     "time": "2026-12-22T08:52:40.308860+09:00",
     "category": "briefing",
     "level": "info",
@@ -70,5 +14,13 @@
     "emoji": "🚨",
     "title": "위험 등급 상승: 안전 → 주의",
     "detail": "35/100 · 매수량 25% 축소 · 공포탐욕 40 공포 · 코스피 -2.0% 급락"
+  },
+  {
+    "time": "2026-12-23T06:01:21.182416+09:00",
+    "category": "briefing",
+    "level": "info",
+    "emoji": "🌙",
+    "title": "미국 마감",
+    "detail": "S&P -0.42% / 나스닥 -1.08% / VIX 17.40 / 환율 1,337원 · 📊 미국 혼조 — 코스피 횡보 가능성. 개별 종목 대응 집중."
   }
 ]
