@@ -1,54 +1,23 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-21T15:46:20.987841",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-22T15:46:25.574293",
   "source_phase": "close_summary",
   "picks": [
     {
-      "code": "005380",
-      "name": "현대차",
-      "sector": "자동차",
-      "score_bonus": 10,
-      "today_change": 15.23,
-      "today_vol_ratio": 380.0,
-      "today_score": 52,
-      "reasons": [
-        "오늘 +15.2% 마감",
-        "거래량 평균 +380%",
-        "스윙점수 52"
-      ],
-      "source": "close_summary"
-    },
-    {
-      "code": "003650",
-      "name": "미창석유",
-      "sector": "기타",
-      "score_bonus": 6,
-      "today_change": 5.53,
-      "today_vol_ratio": 661.0,
+      "code": "047810",
+      "name": "한국항공우주",
+      "sector": "방산",
+      "score_bonus": 7,
+      "today_change": 6.93,
+      "today_vol_ratio": 279.0,
       "today_score": 62,
       "reasons": [
-        "오늘 +5.5% 마감",
-        "거래량 평균 +661%",
+        "오늘 +6.9% 마감",
+        "거래량 평균 +279%",
         "스윙점수 62"
       ],
       "source": "close_summary"
     }
   ],
-  "sector_weights": {
-    "반도체": -1,
-    "IT": -1,
-    "에너지": 1,
-    "정유": 1
-  },
-  "us_etf_changes": {
-    "SOXX": -0.73,
-    "XLK": 0.16,
-    "XLF": 0.12,
-    "XLE": 0.82,
-    "XLV": 0.07,
-    "XLI": 0.49,
-    "XLB": -0.21,
-    "XLY": -0.07
-  },
-  "sector_updated_at": "2026-12-22T06:01:18.292948"
+  "sector_weights": {}
 }
