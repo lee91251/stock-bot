@@ -35,56 +35,6 @@
   },
   "recommendations": [
     {
-      "date": "2026-09-29",
-      "month": "2026-09",
-      "ticker": "243070.KQ",
-      "name": "휴온스",
-      "price": 19140.0,
-      "score": 118,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-09-29",
-      "month": "2026-09",
-      "ticker": "001750.KS",
-      "name": "한양증권",
-      "price": 19220.0,
-      "score": 108,
-      "buy_signal": false,
-      "result": null
-    },
-    {
-      "date": "2026-09-29",
-      "month": "2026-09",
-      "ticker": "310200.KQ",
-      "name": "애니플러스",
-      "price": 1925.0,
-      "score": 103,
-      "buy_signal": false,
-      "result": null
-    },
-    {
-      "date": "2026-09-29",
-      "month": "2026-09",
-      "ticker": "019180.KS",
-      "name": "티에이치엔",
-      "price": 5020.0,
-      "score": 103,
-      "buy_signal": false,
-      "result": null
-    },
-    {
-      "date": "2026-09-29",
-      "month": "2026-09",
-      "ticker": "033270.KS",
-      "name": "유나이티드제약",
-      "price": 17630.0,
-      "score": 100,
-      "buy_signal": false,
-      "result": null
-    },
-    {
       "date": "2026-09-30",
       "month": "2026-09",
       "ticker": "243070.KQ",
@@ -3032,6 +2982,56 @@
       "price": 29450.0,
       "score": 100,
       "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-24",
+      "month": "2026-12",
+      "ticker": "015760.KS",
+      "name": "한국전력",
+      "price": 27150.0,
+      "score": 109,
+      "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-12-24",
+      "month": "2026-12",
+      "ticker": "298000.KS",
+      "name": "효성화학",
+      "price": 32100.0,
+      "score": 104,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-24",
+      "month": "2026-12",
+      "ticker": "069620.KS",
+      "name": "대웅제약",
+      "price": 100400.0,
+      "score": 100,
+      "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-12-24",
+      "month": "2026-12",
+      "ticker": "317450.KS",
+      "name": "명인제약",
+      "price": 43300.0,
+      "score": 99,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-24",
+      "month": "2026-12",
+      "ticker": "117580.KS",
+      "name": "대성에너지",
+      "price": 6800.0,
+      "score": 99,
+      "buy_signal": false,
       "result": null
     }
   ]
