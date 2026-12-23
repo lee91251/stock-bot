@@ -1,44 +1,38 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-22T15:46:25.574293",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-23T15:43:29.308190",
   "source_phase": "close_summary",
   "picks": [
     {
-      "code": "047810",
-      "name": "한국항공우주",
-      "sector": "방산",
-      "score_bonus": 7,
-      "today_change": 6.93,
-      "today_vol_ratio": 279.0,
+      "code": "034020",
+      "name": "두산에너빌리티",
+      "sector": "원전",
+      "score_bonus": 8,
+      "today_change": 7.71,
+      "today_vol_ratio": 229.0,
+      "today_score": 63,
+      "reasons": [
+        "오늘 +7.7% 마감",
+        "거래량 평균 +229%",
+        "스윙점수 63"
+      ],
+      "source": "close_summary"
+    },
+    {
+      "code": "018880",
+      "name": "한온시스템",
+      "sector": "자동차",
+      "score_bonus": 6,
+      "today_change": 5.8,
+      "today_vol_ratio": 251.0,
       "today_score": 62,
       "reasons": [
-        "오늘 +6.9% 마감",
-        "거래량 평균 +279%",
+        "오늘 +5.8% 마감",
+        "거래량 평균 +251%",
         "스윙점수 62"
       ],
       "source": "close_summary"
     }
   ],
-  "sector_weights": {
-    "반도체": -5,
-    "IT": -5,
-    "통신": -3,
-    "AI": -3,
-    "금융": 1,
-    "은행": 1,
-    "보험": 1,
-    "에너지": 1,
-    "정유": 1
-  },
-  "us_etf_changes": {
-    "SOXX": -4.68,
-    "XLK": -2.25,
-    "XLF": 0.55,
-    "XLE": 1.46,
-    "XLV": 0.28,
-    "XLI": -0.19,
-    "XLB": 0.09,
-    "XLY": 0.46
-  },
-  "sector_updated_at": "2026-12-23T06:01:22.574029"
+  "sector_weights": {}
 }
