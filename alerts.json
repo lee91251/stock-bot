@@ -1,13 +1,5 @@
 [
   {
-    "time": "2026-12-23T14:48:16.378089+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ 한화시스템",
-    "detail": "단일판매ㆍ공급계약체결              "
-  },
-  {
     "time": "2026-12-24T06:01:33.846472+09:00",
     "category": "briefing",
     "level": "info",
@@ -46,5 +38,13 @@
     "emoji": "✅",
     "title": "DART ✅ GS건설",
     "detail": "단일판매ㆍ공급계약체결              "
+  },
+  {
+    "time": "2026-12-25T06:01:14.453328+09:00",
+    "category": "briefing",
+    "level": "info",
+    "emoji": "🌙",
+    "title": "미국 마감",
+    "detail": "S&P +0.71% / 나스닥 +0.63% / VIX 14.82 / 환율 1,333원 · 📊 미국 혼조 — 코스피 횡보 가능성. 개별 종목 대응 집중."
   }
 ]
