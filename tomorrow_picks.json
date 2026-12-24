@@ -1,38 +1,7 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-23T15:43:29.308190",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-24T15:36:53.700035",
   "source_phase": "close_summary",
-  "picks": [
-    {
-      "code": "034020",
-      "name": "두산에너빌리티",
-      "sector": "원전",
-      "score_bonus": 8,
-      "today_change": 7.71,
-      "today_vol_ratio": 229.0,
-      "today_score": 63,
-      "reasons": [
-        "오늘 +7.7% 마감",
-        "거래량 평균 +229%",
-        "스윙점수 63"
-      ],
-      "source": "close_summary"
-    },
-    {
-      "code": "018880",
-      "name": "한온시스템",
-      "sector": "자동차",
-      "score_bonus": 6,
-      "today_change": 5.8,
-      "today_vol_ratio": 251.0,
-      "today_score": 62,
-      "reasons": [
-        "오늘 +5.8% 마감",
-        "거래량 평균 +251%",
-        "스윙점수 62"
-      ],
-      "source": "close_summary"
-    }
-  ],
+  "picks": [],
   "sector_weights": {}
 }
