@@ -1,21 +1,5 @@
 [
   {
-    "time": "2026-12-23T08:52:56.734431+09:00",
-    "category": "briefing",
-    "level": "info",
-    "emoji": "🔔",
-    "title": "장 시작 전",
-    "detail": "코스피 +0.00% / VIX 17.4 / 공포탐욕 50(중립)"
-  },
-  {
-    "time": "2026-12-23T09:07:59.450577+09:00",
-    "category": "risk",
-    "level": "info",
-    "emoji": "✅",
-    "title": "위험 등급 하락: 주의 → 안전",
-    "detail": "0/100 — 정상화 추세"
-  },
-  {
     "time": "2026-12-23T14:48:16.378089+09:00",
     "category": "disclosure",
     "level": "info",
@@ -38,5 +22,13 @@
     "emoji": "🔔",
     "title": "장 시작 전",
     "detail": "코스피 +0.00% / VIX 15.7 / 공포탐욕 60(탐욕)"
+  },
+  {
+    "time": "2026-12-24T09:37:22.853693+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "✅",
+    "title": "DART ✅ LIG디펜스앤에어로스페이스",
+    "detail": "단일판매ㆍ공급계약체결              "
   }
 ]
