@@ -1,17 +1,12 @@
 {
-  "updated": "2026-12-23 16:07",
-  "breadth": 66.3,
-  "smoothed_5d": 52.9,
+  "updated": "2026-12-24 16:21",
+  "breadth": 40.6,
+  "smoothed_5d": 50.2,
   "ma_days": 5,
   "regime": "good",
   "good_min": 50.0,
   "enforce": false,
   "history": [
-    {
-      "date": "2026-11-04",
-      "breadth": 57.3,
-      "n": 1391
-    },
     {
       "date": "2026-11-05",
       "breadth": 26.5,
@@ -156,6 +151,11 @@
       "date": "2026-12-23",
       "breadth": 66.3,
       "n": 1396
+    },
+    {
+      "date": "2026-12-24",
+      "breadth": 40.6,
+      "n": 1395
     }
   ]
 }
