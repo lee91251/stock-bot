@@ -1,46 +1,6 @@
 [
   {
-    "time": "2026-12-24T06:01:33.846472+09:00",
-    "category": "briefing",
-    "level": "info",
-    "emoji": "🌙",
-    "title": "미국 마감",
-    "detail": "S&P +0.00% / 나스닥 +0.00% / VIX 15.87 / 환율 1,338원 · 📊 미국 혼조 — 코스피 횡보 가능성. 개별 종목 대응 집중."
-  },
-  {
-    "time": "2026-12-24T08:52:46.638546+09:00",
-    "category": "briefing",
-    "level": "info",
-    "emoji": "🔔",
-    "title": "장 시작 전",
-    "detail": "코스피 +0.00% / VIX 15.7 / 공포탐욕 60(탐욕)"
-  },
-  {
-    "time": "2026-12-24T09:37:22.853693+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ LIG디펜스앤에어로스페이스",
-    "detail": "단일판매ㆍ공급계약체결              "
-  },
-  {
-    "time": "2026-12-24T11:12:19.185423+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ LIG디펜스앤에어로스페이스",
-    "detail": "단일판매ㆍ공급계약체결              "
-  },
-  {
-    "time": "2026-12-24T14:08:28.878810+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ GS건설",
-    "detail": "단일판매ㆍ공급계약체결              "
-  },
-  {
-    "time": "2026-12-25T06:01:14.453328+09:00",
+    "time": "2026-12-28T06:01:24.281528+09:00",
     "category": "briefing",
     "level": "info",
     "emoji": "🌙",
