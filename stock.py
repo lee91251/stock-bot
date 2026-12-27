@@ -37,6 +37,7 @@ from finance import (
 # 5/29 Phase 2 2단계: 검증부 (매수/매도 실행 직전 게이트)
 from verify import (
     verify_buy, verify_sell,
+    _KRX_LATE_OPEN, _market_hours,   # 12/27: 개장 지연일(수능·새해 첫날) 한 곳 관리
     log_verify_result, get_verify_stats,
 )
 
@@ -1124,6 +1125,11 @@ BUYBACK_MAX_HELD = int(os.environ.get("BUYBACK_MAX_HELD", "3"))     # 동시 보
 BUYBACK_PATTERN = r"자기주식취득결정|자기주식취득신탁계약체결결정"
 BUYBACK_MIN_MCAP_EOK = 500          # 시가총액 500억 미만 제외(체결·유동성)
 BUYBACK_LAST_HHMM = 1000            # 연구는 '다음날 시가' 진입 → 10시 이후엔 안 삼
+
+
+def _buyback_last_hhmm(now) -> int:
+    """12/27: 자사주·추세 매수 마감 = 그날 개장 + 1시간(평소 10:00 그대로). 10시 개장일(새해 첫날·수능일)엔 11:00 — 고정 10:00이면 그날 매수창이 0분."""
+    return _market_hours(now)[0] + (BUYBACK_LAST_HHMM - 900)
 BUYBACK_MAX_FROM_OPEN = 3.0         # 시가보다 3% 넘게 올라 있으면 시가 진입이 아니므로 안 삼
 # 11/20 강화(자가학습/14_weapons·15_buyback_dip_check 검산): 신호의 힘은 '많이 빠진 뒤 나온 자사주 매입'에 몰려 있음.
 #   공시 전 20거래일 −10%↓ (전체 1,463건): 10일 보유 +6.67% / 손절 −8%만 걸고 10일 +4.89% (9년 모두 플러스, 최악 −17%)
@@ -5390,17 +5396,7 @@ def _check_monitor_signals(prev_scores: dict) -> list:
     return signals
 
 
-# 10/29: 개장 지연일 — 수능일엔 KRX가 정규장을 1시간 늦춤(10:00~16:30, 매년 관례). 매년 11월 수능일 추가.
-_KRX_LATE_OPEN = {
-    "2026-11-19": (1000, 1630),   # 2027학년도 수능 (목) — 2025 수능(11/13)도 10:00~16:30
-}
-
-
-def _market_hours(now: datetime) -> tuple:
-    """그날 정규장 (개장 HHMM, 마감 HHMM). 평소 (900, 1530)."""
-    return _KRX_LATE_OPEN.get(now.strftime("%Y-%m-%d"), (900, 1530))
-
-
+# 개장 지연일 목록·_market_hours는 verify.py로 옮김(12/27) — 검증부도 같은 목록을 쓰도록. 위 import로 가져옴.
 def _is_market_open(now: datetime) -> bool:
     """한국 주식시장 정규 개장 시간(평소 09:00~15:30 KST, 수능일 10:00~16:30) 여부."""
     hm = now.hour * 100 + now.minute
@@ -6631,7 +6627,7 @@ def build_trend_picks() -> dict:
 
 def _trend_candidates(now: datetime) -> list:
     """11/20: 직전 거래일 장 마감에 뽑은 trend_picks.json → 오늘 10시 전·시가+3% 이내만 (연구의 '다음날 시가' 진입)."""
-    if now.hour * 100 + now.minute >= BUYBACK_LAST_HHMM:
+    if now.hour * 100 + now.minute >= _buyback_last_hhmm(now):
         return []
     try:
         tp = json.load(open(TREND_PICKS_FILE, encoding="utf-8"))
@@ -6674,7 +6670,7 @@ def _buyback_candidates(bi: dict, now: datetime, preopen: bool = False) -> list:
     반환 dict는 analyze() 결과와 같은 모양(매수 루프 공용). 나쁜 공시 거르기는 호출한 쪽에서 공통으로.
     preopen=True (11/30): 장 시작 전 동시호가 주문용 — 시가가 아직 없으니 시가 관련 검사 생략, price=현재가(장전엔 전일 종가).
     """
-    if not bi or now.hour * 100 + now.minute >= BUYBACK_LAST_HHMM:
+    if not bi or now.hour * 100 + now.minute >= _buyback_last_hhmm(now):
         return []
     today = now.strftime("%Y%m%d")
     prev = now - timedelta(days=1)
@@ -6864,7 +6860,8 @@ def run_auto_buy(weapons_only: bool = False):
 
     now = _now_kst()
     # 첫 호출 판단 — 09:00~09:40 사이만 텔레그램 차단/안내. 그 외 호출은 콘솔만.
-    is_first_call = now.hour == 9 and now.minute < 40 and not weapons_only
+    _o1 = _market_hours(now)[0]   # 12/27: 10시 개장일엔 10:00~10:39가 첫 회차
+    is_first_call = _o1 <= now.hour * 100 + now.minute < _o1 + 40 and not weapons_only
 
     def _alert(msg: str) -> None:
         if is_first_call:
@@ -7214,7 +7211,7 @@ def run_auto_buy(weapons_only: bool = False):
     _bi = {}
     _bi_fail = 0
     _bb_ok_risk = (not _risk_halt) or BUYBACK_IGNORE_RISK
-    _need_bb = BUYBACK_ENABLED and _bb_ok_risk and now.hour * 100 + now.minute < BUYBACK_LAST_HHMM
+    _need_bb = BUYBACK_ENABLED and _bb_ok_risk and now.hour * 100 + now.minute < _buyback_last_hhmm(now)
     if (BAD_DART_ENFORCE and candidates) or _need_bb:   # 거를 후보도 없고 자사주 시간도 아니면 조회 생략(회차 시간 절약)
         try:
             _t1 = time.time()
@@ -9501,7 +9498,7 @@ if __name__ == "__main__":
                 print(f"[autobuy] 선행 매도점검 오류(매수는 계속): {_e}")
             # 11/21 회장 "무조건 벌어": 10시 전엔 자사주·추세 무기부터 분석 없이 바로 매수(시가에 가깝게) → 그다음 일반 회차
             _nw = _now_kst()
-            if (BUYBACK_ENABLED or TREND_ENABLED) and _nw.hour * 100 + _nw.minute < BUYBACK_LAST_HHMM:
+            if (BUYBACK_ENABLED or TREND_ENABLED) and _nw.hour * 100 + _nw.minute < _buyback_last_hhmm(_nw):
                 try:
                     run_auto_buy(weapons_only=True)
                 except Exception as _e:

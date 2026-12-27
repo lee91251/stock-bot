@@ -60,6 +60,20 @@ _KRX_HOLIDAYS = {
 }
 
 
+# 10/29: 개장 지연일 — 수능일엔 KRX가 정규장을 1시간 늦춤(10:00~16:30, 매년 관례). 매년 11월 수능일 추가.
+# 12/27: 새해 첫 거래일은 개장식으로 개장만 1시간 늦춤(10:00~15:30, 마감은 평소대로). 매년 1월 첫 거래일 추가.
+_KRX_LATE_OPEN = {
+    "2026-11-19": (1000, 1630),   # 2027학년도 수능 (목) — 2025 수능(11/13)도 10:00~16:30
+    "2027-01-04": (1000, 1530),   # 2027 첫 거래일 (월) 개장식 — 거래소 12/17 안내(언론 보도), 마감 15:30 그대로
+    "2027-11-18": (1000, 1630),   # 2028학년도 수능 (목) — 교육부 2025-06-02 발표. 시간은 관례, 거래소 공지 나오면 재확인
+}
+
+
+def _market_hours(now: datetime) -> tuple:
+    """그날 정규장 (개장 HHMM, 마감 HHMM). 평소 (900, 1530)."""
+    return _KRX_LATE_OPEN.get(now.strftime("%Y-%m-%d"), (900, 1530))
+
+
 # ════════════════════════════════════════════════
 # 한도 설정 (회장 메모리 — 5/13 Regime-Adaptive 그대로)
 # ════════════════════════════════════════════════
@@ -155,9 +169,10 @@ def verify_buy(req: dict) -> dict:
         return {"ok": False, "rejects": rejects, "warnings": warnings}  # 즉시 종료
 
     # ── 게이트 2: 장 시간 (09:00~15:30 KST) ──
-    if not (9 <= now.hour < 15 or (now.hour == 15 and now.minute < 30)):
+    _o, _c = _market_hours(now)   # 12/27: 늦은 개장일(수능·새해 첫날) 반영
+    if not (_o <= now.hour * 100 + now.minute < _c):
         rejects.append(_reject(
-            "장시간", f"장 시간 외 {now.strftime('%H:%M')} (09:00~15:30 KST)",
+            "장시간", f"장 시간 외 {now.strftime('%H:%M')} ({_o//100:02d}:{_o%100:02d}~{_c//100:02d}:{_c%100:02d} KST)",
             now=now.strftime("%H:%M"),
         ))
 
@@ -324,7 +339,8 @@ def verify_sell(req: dict) -> dict:
         ))
 
     # ── 게이트 3: 장 시간 ──
-    if not (9 <= now.hour < 15 or (now.hour == 15 and now.minute < 30)):
+    _o, _c = _market_hours(now)   # 12/27: 늦은 개장일(수능·새해 첫날) 반영
+    if not (_o <= now.hour * 100 + now.minute < _c):
         rejects.append(_reject(
             "장시간", f"장 시간 외 {now.strftime('%H:%M')}",
             now=now.strftime("%H:%M"),
