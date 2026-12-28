@@ -35,56 +35,6 @@
   },
   "recommendations": [
     {
-      "date": "2026-10-01",
-      "month": "2026-10",
-      "ticker": "037710.KS",
-      "name": "광주신세계",
-      "price": 34150.0,
-      "score": 116,
-      "buy_signal": false,
-      "result": null
-    },
-    {
-      "date": "2026-10-01",
-      "month": "2026-10",
-      "ticker": "243070.KQ",
-      "name": "휴온스",
-      "price": 18970.0,
-      "score": 113,
-      "buy_signal": false,
-      "result": null
-    },
-    {
-      "date": "2026-10-01",
-      "month": "2026-10",
-      "ticker": "067160.KQ",
-      "name": "SOOP",
-      "price": 35950.0,
-      "score": 111,
-      "buy_signal": false,
-      "result": null
-    },
-    {
-      "date": "2026-10-01",
-      "month": "2026-10",
-      "ticker": "001800.KS",
-      "name": "오리온홀딩스",
-      "price": 23200.0,
-      "score": 110,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-10-01",
-      "month": "2026-10",
-      "ticker": "089470.KS",
-      "name": "HDC현대EP",
-      "price": 3750.0,
-      "score": 109,
-      "buy_signal": false,
-      "result": null
-    },
-    {
       "date": "2026-10-02",
       "month": "2026-10",
       "ticker": "267980.KQ",
@@ -3032,6 +2982,56 @@
       "price": 1461.0,
       "score": 101,
       "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-29",
+      "month": "2026-12",
+      "ticker": "316140.KS",
+      "name": "우리금융지주",
+      "price": 30200.0,
+      "score": 109,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-29",
+      "month": "2026-12",
+      "ticker": "013520.KS",
+      "name": "화승코퍼레이션",
+      "price": 1848.0,
+      "score": 108,
+      "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-12-29",
+      "month": "2026-12",
+      "ticker": "055550.KS",
+      "name": "신한지주",
+      "price": 86100.0,
+      "score": 107,
+      "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-12-29",
+      "month": "2026-12",
+      "ticker": "019010.KQ",
+      "name": "베뉴지",
+      "price": 3405.0,
+      "score": 107,
+      "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-12-29",
+      "month": "2026-12",
+      "ticker": "069620.KS",
+      "name": "대웅제약",
+      "price": 99400.0,
+      "score": 106,
+      "buy_signal": false,
       "result": null
     }
   ]
