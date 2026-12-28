@@ -14,5 +14,13 @@
     "emoji": "🔔",
     "title": "장 시작 전",
     "detail": "코스피 +0.44% / VIX 14.8 / 공포탐욕 65(탐욕)"
+  },
+  {
+    "time": "2026-12-28T09:03:17.251799+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "✅",
+    "title": "DART ✅ 현대로템",
+    "detail": "단일판매ㆍ공급계약체결              "
   }
 ]

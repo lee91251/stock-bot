@@ -33,23 +33,6 @@
       "buyback_date": "20261217",
       "pre20": -13.6,
       "exit_rule": "buyback"
-    },
-    "089030": {
-      "name": "테크윙",
-      "qty": 30,
-      "buy_price": 33000.0,
-      "buy_date": "2026-12-18",
-      "buy_time": "08:51",
-      "buy_amount": 990000.0,
-      "partial_sold": false,
-      "score": 0,
-      "swing_score": 0,
-      "sector": "자사주 매입",
-      "order_no": "0000001748",
-      "strategy": "buyback",
-      "buyback_date": "20261217",
-      "pre20": -12.7,
-      "exit_rule": "buyback"
     }
   },
   "history": [
@@ -1864,6 +1847,24 @@
       "strategy": "buyback",
       "tag": "🏦 자사주 매입",
       "preopen": true
+    },
+    {
+      "date": "2026-12-28",
+      "time": "09:01",
+      "side": "sell",
+      "code": "089030",
+      "name": "테크윙",
+      "qty": 30,
+      "price": 30200.0,
+      "amount": 906000.0,
+      "reason": "자사주 스윙 손절 (-8.5%)",
+      "pct": -8.48,
+      "sector": "자사주 매입",
+      "strategy": "buyback",
+      "buy_price": 33000.0,
+      "profit": -84000,
+      "ai_opinion": "",
+      "journal": ""
     }
   ],
   "daily": {
@@ -2376,6 +2377,11 @@
       "buy_count": 0,
       "buy_amount": 0,
       "trade_count": 0
+    },
+    "2026-12-28": {
+      "buy_count": 0,
+      "buy_amount": 0,
+      "trade_count": 1
     }
   },
   "loss_cooldown": {
@@ -2385,7 +2391,8 @@
     "004490": "2026-10-18",
     "035900": "2026-10-30",
     "170900": "2026-11-01",
-    "317530": "2026-12-12"
+    "317530": "2026-12-12",
+    "089030": "2026-12-31"
   },
   "halted": false,
   "pending_cancel": {},
