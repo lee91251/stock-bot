@@ -3,5 +3,19 @@
   "generated_at": "2026-12-28T15:36:58.639805",
   "source_phase": "close_summary",
   "picks": [],
-  "sector_weights": {}
+  "sector_weights": {
+    "반도체": 1,
+    "IT": 1
+  },
+  "us_etf_changes": {
+    "SOXX": 0.6,
+    "XLK": -0.13,
+    "XLF": -0.18,
+    "XLE": 0.37,
+    "XLV": -0.07,
+    "XLI": 0.01,
+    "XLB": 0.3,
+    "XLY": -0.4
+  },
+  "sector_updated_at": "2026-12-29T06:01:16.758389"
 }
