@@ -1,22 +1,5 @@
 {
   "positions": {
-    "042700": {
-      "name": "한미반도체",
-      "qty": 6,
-      "buy_price": 162100.0,
-      "buy_date": "2026-12-14",
-      "buy_time": "08:51",
-      "buy_amount": 972600.0,
-      "partial_sold": false,
-      "score": 0,
-      "swing_score": 0,
-      "sector": "자사주 매입",
-      "order_no": "0000001688",
-      "strategy": "buyback",
-      "buyback_date": "20261211",
-      "pre20": -12.5,
-      "exit_rule": "buyback"
-    },
     "009240": {
       "name": "한샘",
       "qty": 35,
@@ -1865,6 +1848,24 @@
       "profit": -84000,
       "ai_opinion": "",
       "journal": ""
+    },
+    {
+      "date": "2026-12-29",
+      "time": "09:01",
+      "side": "sell",
+      "code": "042700",
+      "name": "한미반도체",
+      "qty": 6,
+      "price": 162000.0,
+      "amount": 972000.0,
+      "reason": "자사주 스윙 10거래일 보유 완료 (-0.1%)",
+      "pct": -0.06,
+      "sector": "자사주 매입",
+      "strategy": "buyback",
+      "buy_price": 162100.0,
+      "profit": -600,
+      "ai_opinion": "",
+      "journal": ""
     }
   ],
   "daily": {
@@ -2379,6 +2380,11 @@
       "trade_count": 0
     },
     "2026-12-28": {
+      "buy_count": 0,
+      "buy_amount": 0,
+      "trade_count": 1
+    },
+    "2026-12-29": {
       "buy_count": 0,
       "buy_amount": 0,
       "trade_count": 1
