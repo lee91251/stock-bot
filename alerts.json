@@ -1,37 +1,5 @@
 [
   {
-    "time": "2026-12-28T11:39:16.940059+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ DL이앤씨",
-    "detail": "단일판매ㆍ공급계약체결              "
-  },
-  {
-    "time": "2026-12-28T12:18:12.151123+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 삼성전자 🏠",
-    "detail": "임원ㆍ주요주주특정증권등소유상황보고서"
-  },
-  {
-    "time": "2026-12-28T13:48:20.684558+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ DL이앤씨",
-    "detail": "[기재정정]단일판매ㆍ공급계약체결              "
-  },
-  {
-    "time": "2026-12-29T06:01:15.165368+09:00",
-    "category": "briefing",
-    "level": "info",
-    "emoji": "🌙",
-    "title": "미국 마감",
-    "detail": "S&P -0.16% / 나스닥 -0.38% / VIX 15.65 / 환율 1,338원 · 📊 미국 혼조 — 코스피 횡보 가능성. 개별 종목 대응 집중."
-  },
-  {
     "time": "2026-12-29T08:51:23.704927+09:00",
     "category": "briefing",
     "level": "info",
@@ -54,5 +22,13 @@
     "emoji": "✅",
     "title": "DART ✅ 한국항공우주",
     "detail": "[기재정정]단일판매ㆍ공급계약체결              "
+  },
+  {
+    "time": "2026-12-30T06:01:22.194923+09:00",
+    "category": "briefing",
+    "level": "info",
+    "emoji": "🌙",
+    "title": "미국 마감",
+    "detail": "S&P -0.34% / 나스닥 -0.61% / VIX 15.58 / 환율 1,332원 · 📊 미국 혼조 — 코스피 횡보 가능성. 개별 종목 대응 집중."
   }
 ]

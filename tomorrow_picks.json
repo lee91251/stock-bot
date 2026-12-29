@@ -19,5 +19,23 @@
       "source": "close_summary"
     }
   ],
-  "sector_weights": {}
+  "sector_weights": {
+    "반도체": -3,
+    "IT": -3,
+    "통신": -1,
+    "AI": -1,
+    "에너지": 1,
+    "정유": 1
+  },
+  "us_etf_changes": {
+    "SOXX": -1.85,
+    "XLK": -0.62,
+    "XLF": -0.05,
+    "XLE": 1.32,
+    "XLV": 0.21,
+    "XLI": -0.31,
+    "XLB": 0.22,
+    "XLY": -0.06
+  },
+  "sector_updated_at": "2026-12-30T06:01:23.573879"
 }
