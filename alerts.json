@@ -1,29 +1,5 @@
 [
   {
-    "time": "2026-12-28T08:52:06.860193+09:00",
-    "category": "briefing",
-    "level": "info",
-    "emoji": "🔔",
-    "title": "장 시작 전",
-    "detail": "코스피 +0.44% / VIX 14.8 / 공포탐욕 65(탐욕)"
-  },
-  {
-    "time": "2026-12-28T09:03:17.251799+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ 현대로템",
-    "detail": "단일판매ㆍ공급계약체결              "
-  },
-  {
-    "time": "2026-12-28T09:22:00.210721+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 한미반도체 🏠",
-    "detail": "기업설명회(IR)개최(안내공시)              "
-  },
-  {
     "time": "2026-12-28T11:39:16.940059+09:00",
     "category": "disclosure",
     "level": "info",
@@ -62,5 +38,13 @@
     "emoji": "🔔",
     "title": "장 시작 전",
     "detail": "코스피 +0.00% / VIX 15.4 / 공포탐욕 60(탐욕)"
+  },
+  {
+    "time": "2026-12-29T10:48:05.170335+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "📰",
+    "title": "DART 📰 삼성전자 🏠",
+    "detail": "임원ㆍ주요주주특정증권등소유상황보고서"
   }
 ]
