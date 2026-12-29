@@ -35,56 +35,6 @@
   },
   "recommendations": [
     {
-      "date": "2026-10-02",
-      "month": "2026-10",
-      "ticker": "267980.KQ",
-      "name": "매일유업",
-      "price": 33200.0,
-      "score": 110,
-      "buy_signal": false,
-      "result": null
-    },
-    {
-      "date": "2026-10-02",
-      "month": "2026-10",
-      "ticker": "001750.KS",
-      "name": "한양증권",
-      "price": 19160.0,
-      "score": 108,
-      "buy_signal": false,
-      "result": null
-    },
-    {
-      "date": "2026-10-02",
-      "month": "2026-10",
-      "ticker": "037710.KS",
-      "name": "광주신세계",
-      "price": 33750.0,
-      "score": 108,
-      "buy_signal": false,
-      "result": null
-    },
-    {
-      "date": "2026-10-02",
-      "month": "2026-10",
-      "ticker": "243070.KQ",
-      "name": "휴온스",
-      "price": 19300.0,
-      "score": 108,
-      "buy_signal": true,
-      "result": null
-    },
-    {
-      "date": "2026-10-02",
-      "month": "2026-10",
-      "ticker": "039490.KS",
-      "name": "키움증권",
-      "price": 262500.0,
-      "score": 106,
-      "buy_signal": false,
-      "result": null
-    },
-    {
       "date": "2026-10-06",
       "month": "2026-10",
       "ticker": "079960.KQ",
@@ -3031,6 +2981,56 @@
       "name": "대웅제약",
       "price": 99400.0,
       "score": 106,
+      "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-12-30",
+      "month": "2026-12",
+      "ticker": "013520.KS",
+      "name": "화승코퍼레이션",
+      "price": 1830.0,
+      "score": 118,
+      "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-12-30",
+      "month": "2026-12",
+      "ticker": "034590.KS",
+      "name": "인천도시가스",
+      "price": 25600.0,
+      "score": 115,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-30",
+      "month": "2026-12",
+      "ticker": "014440.KS",
+      "name": "영보화학",
+      "price": 4585.0,
+      "score": 113,
+      "buy_signal": false,
+      "result": null
+    },
+    {
+      "date": "2026-12-30",
+      "month": "2026-12",
+      "ticker": "004650.KQ",
+      "name": "창해에탄올",
+      "price": 9130.0,
+      "score": 111,
+      "buy_signal": true,
+      "result": null
+    },
+    {
+      "date": "2026-12-30",
+      "month": "2026-12",
+      "ticker": "067160.KQ",
+      "name": "SOOP",
+      "price": 33500.0,
+      "score": 110,
       "buy_signal": false,
       "result": null
     }
