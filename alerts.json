@@ -30,5 +30,13 @@
     "emoji": "🔔",
     "title": "장 시작 전",
     "detail": "코스피 +0.00% / VIX 15.6 / 공포탐욕 60(탐욕)"
+  },
+  {
+    "time": "2026-12-30T09:28:06.886265+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "✅",
+    "title": "DART ✅ 한화시스템",
+    "detail": "단일판매ㆍ공급계약체결              "
   }
 ]
