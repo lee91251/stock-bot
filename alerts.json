@@ -1,21 +1,5 @@
 [
   {
-    "time": "2026-12-29T10:48:05.170335+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 삼성전자 🏠",
-    "detail": "임원ㆍ주요주주특정증권등소유상황보고서"
-  },
-  {
-    "time": "2026-12-29T11:18:30.214908+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ 한국항공우주",
-    "detail": "[기재정정]단일판매ㆍ공급계약체결              "
-  },
-  {
     "time": "2026-12-30T06:01:22.194923+09:00",
     "category": "briefing",
     "level": "info",
@@ -37,6 +21,14 @@
     "level": "info",
     "emoji": "✅",
     "title": "DART ✅ 한화시스템",
+    "detail": "단일판매ㆍ공급계약체결              "
+  },
+  {
+    "time": "2026-12-30T14:03:24.762150+09:00",
+    "category": "disclosure",
+    "level": "info",
+    "emoji": "✅",
+    "title": "DART ✅ LIG디펜스앤에어로스페이스",
     "detail": "단일판매ㆍ공급계약체결              "
   }
 ]
