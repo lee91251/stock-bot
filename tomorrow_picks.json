@@ -1,41 +1,53 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-29T15:46:07.548501",
+  "date": "2027-01-04",
+  "generated_at": "2026-12-30T15:44:57.147211",
   "source_phase": "close_summary",
   "picks": [
     {
-      "code": "196170",
-      "name": "알테오젠",
-      "sector": "바이오",
-      "score_bonus": 8,
-      "today_change": 8.45,
-      "today_vol_ratio": 159.0,
-      "today_score": 55,
+      "code": "028670",
+      "name": "팬오션",
+      "sector": "기타",
+      "score_bonus": 10,
+      "today_change": 10.13,
+      "today_vol_ratio": 202.0,
+      "today_score": 56,
       "reasons": [
-        "오늘 +8.4% 마감",
-        "거래량 평균 +159%",
-        "스윙점수 55"
+        "오늘 +10.1% 마감",
+        "거래량 평균 +202%",
+        "스윙점수 56"
+      ],
+      "source": "close_summary"
+    },
+    {
+      "code": "383310",
+      "name": "에코프로에이치엔",
+      "sector": "기타",
+      "score_bonus": 6,
+      "today_change": 5.5,
+      "today_vol_ratio": 281.0,
+      "today_score": 62,
+      "reasons": [
+        "오늘 +5.5% 마감",
+        "거래량 평균 +281%",
+        "스윙점수 62"
+      ],
+      "source": "close_summary"
+    },
+    {
+      "code": "009520",
+      "name": "포스코엠텍",
+      "sector": "기타",
+      "score_bonus": 6,
+      "today_change": 5.99,
+      "today_vol_ratio": 284.0,
+      "today_score": 50,
+      "reasons": [
+        "오늘 +6.0% 마감",
+        "거래량 평균 +284%",
+        "스윙점수 50"
       ],
       "source": "close_summary"
     }
   ],
-  "sector_weights": {
-    "반도체": -3,
-    "IT": -3,
-    "통신": -1,
-    "AI": -1,
-    "에너지": 1,
-    "정유": 1
-  },
-  "us_etf_changes": {
-    "SOXX": -1.85,
-    "XLK": -0.62,
-    "XLF": -0.05,
-    "XLE": 1.32,
-    "XLV": 0.21,
-    "XLI": -0.31,
-    "XLB": 0.22,
-    "XLY": -0.06
-  },
-  "sector_updated_at": "2026-12-30T06:01:23.573879"
+  "sector_weights": {}
 }
