@@ -1,66 +1,18 @@
 [
   {
-    "time": "2026-12-30T06:01:22.194923+09:00",
-    "category": "briefing",
-    "level": "info",
-    "emoji": "🌙",
-    "title": "미국 마감",
-    "detail": "S&P -0.34% / 나스닥 -0.61% / VIX 15.58 / 환율 1,332원 · 📊 미국 혼조 — 코스피 횡보 가능성. 개별 종목 대응 집중."
-  },
-  {
-    "time": "2026-12-30T08:52:23.709273+09:00",
-    "category": "briefing",
-    "level": "info",
-    "emoji": "🔔",
-    "title": "장 시작 전",
-    "detail": "코스피 +0.00% / VIX 15.6 / 공포탐욕 60(탐욕)"
-  },
-  {
-    "time": "2026-12-30T09:28:06.886265+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ 한화시스템",
-    "detail": "단일판매ㆍ공급계약체결              "
-  },
-  {
-    "time": "2026-12-30T14:03:24.762150+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "✅",
-    "title": "DART ✅ LIG디펜스앤에어로스페이스",
-    "detail": "단일판매ㆍ공급계약체결              "
-  },
-  {
-    "time": "2026-12-30T15:03:46.265236+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 케이씨씨 🏠",
-    "detail": "임원ㆍ주요주주특정증권등소유상황보고서"
-  },
-  {
-    "time": "2026-12-30T15:18:16.438254+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 케이씨씨 🏠",
-    "detail": "임원ㆍ주요주주특정증권등소유상황보고서"
-  },
-  {
-    "time": "2026-12-30T15:18:16.438613+09:00",
-    "category": "disclosure",
-    "level": "info",
-    "emoji": "📰",
-    "title": "DART 📰 케이씨씨 🏠",
-    "detail": "임원ㆍ주요주주특정증권등소유상황보고서"
-  },
-  {
     "time": "2026-12-31T06:01:21.224709+09:00",
     "category": "briefing",
     "level": "info",
     "emoji": "🌙",
     "title": "미국 마감",
     "detail": "S&P -0.84% / 나스닥 -0.83% / VIX 16.95 / 환율 1,335원 · 📊 미국 혼조 — 코스피 횡보 가능성. 개별 종목 대응 집중."
+  },
+  {
+    "time": "2027-01-01T06:01:07.619698+09:00",
+    "category": "briefing",
+    "level": "info",
+    "emoji": "🌙",
+    "title": "미국 마감",
+    "detail": "S&P -0.90% / 나스닥 -0.96% / VIX 17.91 / 환율 1,331원 · 📊 미국 혼조 — 코스피 횡보 가능성. 개별 종목 대응 집중."
   }
 ]
