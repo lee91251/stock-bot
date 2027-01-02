@@ -180,6 +180,21 @@
    "net_wo_best": 297625,
    "verdict": "표본부족",
    "stage": "관찰"
+  },
+  {
+   "date": "2027-01-02",
+   "from": "2026-11-07",
+   "trades": 11,
+   "profit": 630689,
+   "cost": 24761,
+   "net": 605928,
+   "bot_pct": 6.06,
+   "kospi_pct": 2.33,
+   "kospi_memo": "11/06→12/30 yfinance",
+   "t": 1.29,
+   "net_wo_best": 208706,
+   "verdict": "표본부족",
+   "stage": "관찰"
   }
  ]
 }
